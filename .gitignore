@@ -1,4 +1,3 @@
-```gitignore
 # ==========================================
 # python cache and compiled files
 # protects temporary python files generated during execution
@@ -41,11 +40,13 @@ config/secrets.yml
 
 # ==========================================
 # local banking datasets and processing outputs
-# prevents raw source data and locally generated processing files from being uploaded
+# keeps public sample datasets in version control while excluding
+# local raw copies, processed data and quarantined records
 # ==========================================
 
 data/raw/*
 data/processed/*
+data/quarantine/*
 
 # ==========================================
 # databricks local configuration
@@ -80,4 +81,3 @@ desktop.ini
 *.log
 *.tmp
 *.temp
-```
