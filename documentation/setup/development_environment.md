@@ -4,11 +4,13 @@
 
 Before starting the development of Ubuntu Nexus Bank, I needed to establish a properly configured development environment.
 
-The aim was to ensure that the project has a consistent and organised working environment where I can develop, test and manage the different components of the banking data platform.
+The aim was to create a consistent and organised working environment where I could develop, test and manage the different components of the banking data platform.
 
-This setup covers Git configuration, repository management, Python installation, virtual environment creation and dependency management.
+This initial setup covers Git configuration, repository management, Python installation, virtual environment creation, dependency management preparation and synthetic dataset organisation.
 
-Establishing these foundations is important because the project will involve multiple development tools, Python libraries, data processing activities and pipeline implementations.
+Establishing these foundations is important because Ubuntu Nexus Bank will involve multiple datasets, Python-based processing, data ingestion, transformation, validation and pipeline orchestration.
+
+Rather than starting with the actual data engineering implementation immediately, I wanted to make sure that the underlying environment was properly prepared.
 
 ---
 
@@ -16,9 +18,9 @@ Establishing these foundations is important because the project will involve mul
 
 ### What I did
 
-I verified that Git was installed and accessible through the VS Code terminal.
+I first verified that Git was installed and accessible through the VS Code terminal.
 
-I also checked and configured my Git username and email address, which Git uses to identify the author of each commit.
+I also checked and configured my Git username and email address. These details are used by Git to identify the author of each commit.
 
 Commands used:
 
@@ -32,9 +34,9 @@ git config --global user.email
 
 ### Why I did it
 
-Git is the version control system used to manage changes made throughout the development of Ubuntu Nexus Bank.
+Git is the version control system I will use to manage changes throughout the development of Ubuntu Nexus Bank.
 
-Since this project will be developed in stages, I need a reliable way to track changes, maintain previous versions and document the progress of the implementation.
+Since this project will be developed in different stages, I need a reliable way to track changes, maintain previous versions and monitor the progress of the implementation.
 
 Configuring my Git identity also ensures that my contributions are correctly associated with my GitHub account.
 
@@ -52,9 +54,11 @@ Configuring my Git identity also ensures that my contributions are correctly ass
 
 ### What I did
 
-I created the Ubuntu Nexus Bank repository on GitHub, cloned it to my local machine and configured it as my working project directory.
+I created the Ubuntu Nexus Bank repository on GitHub and cloned it to my local machine.
 
-The repository serves as the central location for managing the project's source code, documentation, configuration files and supporting resources.
+The local repository is located within my GitHub projects directory and serves as my main working environment.
+
+The repository will be used to manage the project's source code, documentation, configuration files and other supporting resources.
 
 ### Why I did it
 
@@ -62,13 +66,15 @@ I wanted to establish a centralised location where all project development activ
 
 Working with a local copy allows me to develop and test changes before committing them to the remote GitHub repository.
 
+This also provides a way to maintain a history of the project as it develops.
+
 ### How this helps Ubuntu Nexus Bank
 
 - Establishes a central location for project files.
 - Maintains a history of project development.
 - Supports regular commits and progress tracking.
 - Makes the project accessible to other developers.
-- Provides a foundation for making the project a public learning platform.
+- Provides a foundation for collaboration and future maintenance.
 
 ---
 
@@ -78,9 +84,9 @@ Working with a local copy allows me to develop and test changes before committin
 
 I created and configured a .gitignore file in the root directory of the repository.
 
-The file contains rules that tell Git which files and folders should be excluded from version control.
+The purpose of this file is to tell Git which files and folders should be excluded from version control.
 
-These include:
+The configuration includes rules for excluding:
 
 - Local raw datasets and temporary data files.
 - Python virtual environments.
@@ -97,15 +103,17 @@ git check-ignore -v data/raw/test.csv
 
 Git returned the matching rule from the .gitignore file, confirming that the test file would be ignored.
 
-The .gitignore file was then committed and pushed to GitHub.
+After verifying the configuration, I staged the .gitignore file, committed it and pushed it to GitHub.
 
 ### Why I did it
 
 Not every file created during development needs to be stored in GitHub.
 
-For example, temporary processing files, local development environments and sensitive configuration information should not automatically become part of the public repository.
+For example, temporary processing files, local development environments and sensitive configuration information should not automatically become part of the repository.
 
 I therefore needed to establish rules that separate files required for project development from files that should remain local.
+
+It is also important to understand that .gitignore prevents matching untracked files from being added automatically. It does not remove files that have already been committed.
 
 ### How this helps Ubuntu Nexus Bank
 
@@ -133,6 +141,8 @@ During the verification process, I identified three Python version entries:
 
 The Python 3.12 entry was associated with a previous Anaconda installation that I had uninstalled.
 
+When I attempted to run Python 3.12, the Python launcher returned an error because it could no longer locate the previous Anaconda executable.
+
 I therefore selected Python 3.11.9, which was available and working correctly.
 
 Commands used:
@@ -145,11 +155,15 @@ py -0p
 py -3.11 --version
 ```
 
+The Python launcher confirmed that Python 3.11.9 was accessible.
+
 ### Why I did it
 
 Before installing project libraries or developing Python scripts, I needed to establish which Python installation was working correctly.
 
-Using a consistent Python version helps reduce potential compatibility issues when introducing libraries and tools required by the project.
+Having a known and consistent Python version helps reduce potential compatibility issues when introducing libraries and tools required by the project.
+
+I also wanted to avoid depending on an installation that was no longer available on my machine.
 
 ### How this helps Ubuntu Nexus Bank
 
@@ -165,7 +179,7 @@ Using a consistent Python version helps reduce potential compatibility issues wh
 
 ### What I did
 
-I created a dedicated Python virtual environment inside the Ubuntu Nexus Bank repository.
+After selecting Python 3.11.9, I created a dedicated Python virtual environment inside the Ubuntu Nexus Bank repository.
 
 I used the following command:
 
@@ -173,7 +187,7 @@ I used the following command:
 py -3.11 -m venv .venv
 ```
 
-This created a .venv directory containing the isolated Python environment for the project.
+This created a `.venv` directory containing an isolated Python environment for the project.
 
 I also verified that the directory had been created successfully using:
 
@@ -181,7 +195,13 @@ I also verified that the directory had been created successfully using:
 Test-Path .venv
 ```
 
-The command returned True, confirming that the directory existed.
+The command returned:
+
+```text
+True
+```
+
+This confirmed that the virtual environment directory existed.
 
 ### Why I did it
 
@@ -205,9 +225,9 @@ A virtual environment allows these dependencies to be managed separately from ot
 
 ### What I did
 
-After creating the virtual environment, I attempted to activate it using PowerShell.
+After creating the virtual environment, I initially attempted to activate it using PowerShell.
 
-The activation was blocked because the system's PowerShell execution policy prevented the activation script from running.
+However, the activation was blocked because the system's PowerShell execution policy prevented the activation script from running.
 
 Rather than changing the system-wide execution policy, I opened a Command Prompt terminal in VS Code and activated the environment using:
 
@@ -235,12 +255,15 @@ Creating a virtual environment does not automatically mean that the terminal is 
 
 The environment must be activated so that Python commands and subsequently installed packages use the project's isolated environment.
 
+I also wanted to avoid changing the computer's general PowerShell execution policy just to activate this project environment.
+
 ### How this helps Ubuntu Nexus Bank
 
 - Ensures Python commands use the correct interpreter.
 - Ensures packages are installed within the project environment.
 - Prevents unnecessary changes to the global Python installation.
 - Supports consistent development and testing.
+- Helps isolate Ubuntu Nexus Bank from other Python projects.
 
 ---
 
@@ -248,7 +271,7 @@ The environment must be activated so that Python commands and subsequently insta
 
 ### What I did
 
-I verified that pip was available inside the activated virtual environment.
+With the virtual environment activated, I verified that pip was available.
 
 I used:
 
@@ -262,7 +285,7 @@ The terminal returned:
 pip 24.0
 ```
 
-The displayed installation path pointed to:
+The displayed installation path pointed to the project's virtual environment:
 
 ```text
 ubuntu_nexus_bank\.venv\Lib\site-packages\pip
@@ -284,9 +307,104 @@ Before introducing dependencies, I needed to confirm that the package installer 
 - Provides the foundation for creating a requirements.txt file.
 - Helps another developer reproduce the project's Python environment.
 
+**Note:** At this stage, pip has only been verified. Project-specific dependencies and the requirements.txt file will be introduced as the implementation progresses.
+
 ---
 
-## 9. Summary of Configuration
+## 9. Synthetic Dataset Organisation and Management
+
+### What I did
+
+After preparing the initial development environment, I obtained the synthetic banking datasets created for Ubuntu Nexus Bank and placed them inside the project's local data/raw/ directory.
+
+The dataset pack contains eight CSV files representing different banking activities:
+
+| Dataset | File |
+|---|---|
+| Accounts | accounts.csv |
+| Branches | branches.csv |
+| Channel interactions | channel_interactions.csv |
+| Customers | customers.csv |
+| Fraud alerts | fraud_alerts.csv |
+| Payments | payments.csv |
+| Service cases | service_cases.csv |
+| Transactions | transactions.csv |
+
+I also included the DATA_DICTIONARY.json file, which provides information about the datasets, their structures and the fields they contain.
+
+To keep the project organised, I created three directories:
+
+```text
+data/
+│
+├── raw/
+├── processed/
+└── quarantine/
+```
+
+Each directory has a specific purpose.
+
+**Raw**
+
+Stores the original source datasets before any transformations are applied.
+
+**Processed**
+
+Will store data produced during processing and transformation activities.
+
+**Quarantine**
+
+Will hold records that fail validation or data quality checks and require further investigation.
+
+### Why I did it
+
+I wanted to establish a clear separation between original source data, processed data and records that may contain data quality issues.
+
+This is important because the project will involve multiple stages of data ingestion, transformation and validation.
+
+Keeping these stages organised makes it easier to understand where data originates, how it changes and what happens when records fail validation.
+
+I also configured the .gitignore file to exclude files inside data/raw/ from Git tracking.
+
+I verified this using:
+
+```bash
+git check-ignore -v data/raw/customers.csv
+```
+
+Git successfully identified the exclusion rule defined in .gitignore.
+
+I then ran:
+
+```bash
+git status
+```
+
+The result confirmed that the repository had a clean working tree and that the raw datasets were not being included in Git.
+
+### How this helps Ubuntu Nexus Bank
+
+This organisation provides the foundation for implementing the Medallion Architecture.
+
+- **Bronze Layer:** The original datasets will be ingested while preserving their source information.
+- **Silver Layer:** Data will be cleaned, standardised and validated. Records that fail specific quality checks can be directed to quarantine.
+- **Gold Layer:** Validated data will be modelled into business-ready datasets for reporting and analytics.
+
+Keeping raw datasets outside GitHub also helps prevent unnecessary data files from being committed alongside source code and documentation.
+
+It keeps the repository focused on the engineering solution while allowing the datasets to remain available locally for development.
+
+### Dataset availability and reproducibility
+
+Because the raw datasets are excluded from Git tracking, another developer cloning the repository will not automatically receive the source CSV files.
+
+The dataset pack and its data dictionary must therefore be made available separately, together with instructions explaining where the files should be placed.
+
+This is an important consideration when designing a project that another engineer should be able to reproduce.
+
+---
+
+## 10. Summary of Configuration
 
 The following table summarises the development environment established so far.
 
@@ -295,59 +413,84 @@ The following table summarises the development environment established so far.
 | Version control | Git 2.52.0 | Verified |
 | Repository | GitHub – Ubuntu Nexus Bank | Configured |
 | Git identity | Username and email configured | Verified |
-| Repository protection | .gitignore | Committed |
+| Repository protection | .gitignore | Committed and pushed |
 | Python | 3.11.9 | Selected |
 | Virtual environment | .venv | Created |
 | Environment activation | Windows CMD | Verified |
 | Python interpreter | Python 3.11.9 inside .venv | Verified |
 | Package installer | pip 24.0 | Verified |
+| Raw datasets | Eight synthetic CSV datasets | Organised locally |
+| Data dictionary | DATA_DICTIONARY.json | Added locally |
+| Data directories | raw, processed and quarantine | Created |
 
 ---
 
-## 10. Reproducing the Development Environment
+## 11. Reproducing the Development Environment
 
-Another developer working on Ubuntu Nexus Bank should be able to establish a similar environment by following these steps:
+One of the objectives of Ubuntu Nexus Bank is to make the project understandable and reproducible by another developer.
 
-**1. Clone the repository**
+Someone working on this project should be able to clone the repository, configure their own environment and continue development without depending on my local machine.
+
+The initial setup can be reproduced using the following steps.
+
+### 1. Clone the repository
 
 ```bash
 git clone <repository-url>
 ```
 
-**2. Navigate into the project directory**
+### 2. Navigate into the project directory
 
 ```bash
 cd ubuntu_nexus_bank
 ```
 
-**3. Create the virtual environment**
+### 3. Create the virtual environment
 
 ```bash
 py -3.11 -m venv .venv
 ```
 
-**4. Activate the environment using Windows Command Prompt**
+### 4. Activate the environment using Windows Command Prompt
 
 ```cmd
 .venv\Scripts\activate.bat
 ```
 
-**5. Verify Python**
+### 5. Verify Python
 
 ```cmd
 python --version
 ```
 
-Once the environment is established, the developer can install the project dependencies using the requirements file, which will be introduced as part of the next configuration stage.
+### 6. Obtain the synthetic datasets
+
+Obtain the Ubuntu Nexus Bank synthetic dataset pack separately and place the CSV files and data dictionary inside the project's data/raw/ directory.
+
+### 7. Install project dependencies
+
+Once the project's requirements.txt file has been created:
+
+```bash
+pip install -r requirements.txt
+```
+
+This final step will become applicable once the project dependencies have been defined.
 
 ---
 
-## 11. Conclusion
+## 12. Conclusion
 
 The initial development environment for Ubuntu Nexus Bank has been established.
 
-I have configured Git, introduced repository protection through .gitignore and created an isolated Python environment using Python 3.11.9.
+I have configured Git, created and connected the GitHub repository, introduced repository protection through .gitignore and created an isolated Python environment using Python 3.11.9.
 
-These activities establish the foundation required to develop the banking data platform in an organised and controlled manner.
+I have also organised the synthetic banking datasets into separate directories for raw, processed and quarantined data.
 
-As development progresses, the environment and its dependencies will be documented and maintained to make the project easier to understand, reproduce and extend.
+These activities might appear to be basic preparation, but they establish important foundations for the engineering work that follows.
+
+As the project develops, we will need to manage multiple datasets, introduce Python libraries, build ingestion and transformation processes, implement data quality checks and orchestrate different pipeline activities.
+
+Having an organised and reproducible environment from the beginning will make these activities easier to manage, test, document and maintain.
+
+The next stage is to inspect and profile the eight source datasets so that we understand their structures, relationships, record counts and potential data quality issues before designing the ingestion process.
