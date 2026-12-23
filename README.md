@@ -1,2 +1,5 @@
-# ubuntu_nexus_bank
-Building an end-to-end banking data platform using Python, Databricks, Delta Lake, Azure and Power BI, focusing on data ingestion, transformation, quality checks, audit logging, pipeline orchestration and turning banking data into meaningful insights.
+<p align="center">
+  <img src="assets/ubuntu_banner.png"
+       alt="Ubuntu Nexus Bank - Banking Data Platform"
+       width="100%">
+</p>
