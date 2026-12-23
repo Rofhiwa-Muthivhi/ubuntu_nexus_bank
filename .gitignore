@@ -1,0 +1,83 @@
+```gitignore
+# ==========================================
+# python cache and compiled files
+# protects temporary python files generated during execution
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# python virtual environments
+# prevents local installed packages and environment files from being committed
+# ==========================================
+
+.venv/
+venv/
+env/
+
+# ==========================================
+# environment variables and sensitive information
+# protects credentials, access tokens and local environment settings
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# local configuration files
+# protects machine-specific configuration and files containing private settings
+# ==========================================
+
+config/local.yaml
+config/local.yml
+config/secrets.yaml
+config/secrets.yml
+
+# ==========================================
+# local banking datasets and processing outputs
+# prevents raw source data and locally generated processing files from being uploaded
+# ==========================================
+
+data/raw/*
+data/processed/*
+
+# ==========================================
+# databricks local configuration
+# protects local databricks connection settings and development files
+# ==========================================
+
+.databricks/
+.databricks-connect/
+
+# ==========================================
+# vscode and other ide settings
+# prevents personal editor preferences and workspace configurations from being committed
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# operating system generated files
+# ignores system-specific files that are not part of the project
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# logs and temporary execution files
+# prevents temporary logs and files generated during pipeline execution from being committed
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+```
