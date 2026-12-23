@@ -1,0 +1,50 @@
+{
+  "branches.csv": {
+    "grain": "one row per branch_id",
+    "key": "branch_id",
+    "purpose": "branch reference data",
+    "quality_issues": "one inactive branch; test filtering and historical reference handling"
+  },
+  "customers.csv": {
+    "grain": "one source row per customer_id",
+    "key": "customer_id",
+    "purpose": "customer master and SCD Type 2 practice",
+    "quality_issues": "duplicate key, null province, malformed DOB, inconsistent city whitespace/case, invalid segment"
+  },
+  "accounts.csv": {
+    "grain": "one source row per account_id",
+    "key": "account_id",
+    "purpose": "customer account master",
+    "quality_issues": "orphan customer, invalid account type, negative credit limit, duplicate key"
+  },
+  "transactions.csv": {
+    "grain": "one source row per transaction_id",
+    "key": "transaction_id",
+    "purpose": "financial activity from five channels",
+    "quality_issues": "null and negative amounts, orphan account, invalid channel, malformed timestamp, currency inconsistency, duplicate key"
+  },
+  "payments.csv": {
+    "grain": "one source row per payment_id",
+    "key": "payment_id",
+    "purpose": "payment lifecycle and reconciliation",
+    "quality_issues": "orphan transaction, amount mismatch, invalid status, null rail, duplicate key"
+  },
+  "channel_interactions.csv": {
+    "grain": "one row per interaction_id",
+    "key": "interaction_id",
+    "purpose": "branch/mobile/web/ATM/call-centre service events",
+    "quality_issues": "orphan customer, negative duration, invalid channel/outcome, duplicate key"
+  },
+  "service_cases.csv": {
+    "grain": "one row per case_id",
+    "key": "case_id",
+    "purpose": "customer enquiries, complaints and service turnaround",
+    "quality_issues": "orphan customer, invalid priority, resolved before created, satisfaction outside 1-5"
+  },
+  "fraud_alerts.csv": {
+    "grain": "one row per alert_id",
+    "key": "alert_id",
+    "purpose": "synthetic alert triage analytics only",
+    "quality_issues": "orphan transaction, risk score outside 0-1, invalid status, duplicate key"
+  }
+}

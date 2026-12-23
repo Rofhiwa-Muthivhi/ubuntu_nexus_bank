@@ -1,0 +1,102 @@
+customer_id,first_name,last_name,date_of_birth,city,province,branch_id,customer_segment,created_at,updated_at,consent_marketing
+C0001,Refilwe,Botha,2010-12-07,Soweto,Gauteng,BR007,Everyday,2022-06-23 00:00:00,2026-05-11 00:00:00,False
+C0002,Ayanda,Maseko,1983-01-04,Durban,KwaZulu-Natal,BR001,Student,2025-01-25 00:00:00,2026-11-15 00:00:00,True
+C0003,Nomsa,Radebe,2006-12-16,Soweto,Gauteng,BR008,Small Business,2022-08-30 00:00:00,2026-10-28 00:00:00,False
+C0004,Zanele,Maseko,1984-10-04,Polokwane,Limpopo,BR012,Everyday,2026-06-01 00:00:00,2026-01-16 00:00:00,False
+C0005,Thabo,Naidoo,1992-03-20,  johannesburg ,Western Cape,BR004,Premium,2023-03-21 00:00:00,2026-07-02 00:00:00,True
+C0006,Refilwe,Pillay,1981-03-01,Tembisa,Gauteng,BR011,Everyday,2023-03-27 00:00:00,2026-10-08 00:00:00,True
+C0007,Naledi,Khumalo,2010-09-26,Johannesburg,Gauteng,BR012,Premium,2024-04-01 00:00:00,2026-10-05 00:00:00,True
+C0008,Tshepo,Mokoena,1992-05-23,Midrand,,BR008,Everyday,2023-01-01 00:00:00,2026-08-31 00:00:00,False
+C0009,Tshepo,Maseko,1996-01-10,Mbombela,Mpumalanga,BR009,Everyday,2025-07-03 00:00:00,2026-02-25 00:00:00,False
+C0010,Bongani,Mahlangu,31/31/1990,Durban,KwaZulu-Natal,BR010,Everyday,2026-04-06 00:00:00,2026-12-05 00:00:00,False
+C0011,Tshepo,Maseko,1985-11-16,Sandton,Gauteng,BR006,Student,2025-08-17 00:00:00,2026-11-24 00:00:00,False
+C0012,Nomsa,Khumalo,1961-11-15,Cape Town,Western Cape,BR004,Everyday,2024-05-24 00:00:00,2026-03-28 00:00:00,True
+C0013,Tumelo,Pillay,2002-04-03,Cape Town,Western Cape,BR011,unknown-segment,2023-09-18 00:00:00,2026-09-21 00:00:00,True
+C0014,Karabo,Mthembu,1991-08-28,Polokwane,Limpopo,BR002,Everyday,2026-04-30 00:00:00,2026-10-31 00:00:00,True
+C0015,Ayanda,Mokoena,1978-01-16,Mbombela,Mpumalanga,BR001,Small Business,2024-10-24 00:00:00,2026-12-13 00:00:00,False
+C0016,Tshepo,Nkosi,1976-04-13,Midrand,Gauteng,BR009,Premium,2023-11-02 00:00:00,2026-11-25 00:00:00,False
+C0017,Nandi,Dlamini,1985-12-06,Midrand,Gauteng,BR008,Small Business,2023-09-10 00:00:00,2026-02-21 00:00:00,False
+C0018,Nandi,Naidoo,1978-03-16,Durban,KwaZulu-Natal,BR010,Student,2023-04-20 00:00:00,2026-11-28 00:00:00,True
+C0019,Zanele,Radebe,1999-02-28,Cape Town,Western Cape,BR005,Everyday,2023-07-20 00:00:00,2026-02-23 00:00:00,True
+C0020,Nandi,Nkosi,1967-11-01,Polokwane,Limpopo,BR002,Student,2024-11-11 00:00:00,2026-05-31 00:00:00,True
+C0021,Sipho,Mahlangu,1968-01-01,Soweto,Gauteng,BR005,Everyday,2024-08-01 00:00:00,2026-07-01 00:00:00,False
+C0022,Nomsa,Pillay,1983-07-17,Midrand,Gauteng,BR011,Premium,2023-09-20 00:00:00,2026-11-05 00:00:00,True
+C0023,Tshepo,Maseko,1976-04-22,Tembisa,Gauteng,BR002,Small Business,2022-09-04 00:00:00,2026-02-21 00:00:00,False
+C0024,Mpho,Jacobs,1978-05-24,Durban,KwaZulu-Natal,BR010,Small Business,2023-07-08 00:00:00,2026-04-23 00:00:00,False
+C0025,Sibusiso,Nkosi,1969-03-31,Tembisa,Gauteng,BR007,Student,2023-03-31 00:00:00,2026-12-10 00:00:00,True
+C0026,Lerato,Molefe,1996-06-23,Polokwane,Limpopo,BR003,Premium,2023-07-11 00:00:00,2026-04-01 00:00:00,True
+C0027,Refilwe,Dlamini,1982-04-18,Durban,KwaZulu-Natal,BR009,Student,2024-07-06 00:00:00,2026-07-02 00:00:00,True
+C0028,Palesa,Mthembu,1995-09-22,Cape Town,Western Cape,BR004,Everyday,2022-11-13 00:00:00,2026-05-04 00:00:00,False
+C0029,Refilwe,Ndlovu,1986-10-25,Cape Town,Western Cape,BR011,Everyday,2024-05-25 00:00:00,2026-02-14 00:00:00,True
+C0030,Naledi,Jacobs,1986-02-13,Polokwane,Limpopo,BR004,Student,2022-12-07 00:00:00,2026-03-21 00:00:00,False
+C0031,Zanele,Mahlangu,1993-08-24,Polokwane,Limpopo,BR003,Small Business,2026-08-07 00:00:00,2026-11-11 00:00:00,False
+C0032,Mpho,Pillay,1980-10-06,Tembisa,Gauteng,BR007,Premium,2025-09-07 00:00:00,2026-03-28 00:00:00,False
+C0033,Lindiwe,Jacobs,2005-03-23,Midrand,Gauteng,BR001,Small Business,2025-06-18 00:00:00,2026-08-26 00:00:00,False
+C0034,Tshepo,Naidoo,2013-05-15,Tembisa,Gauteng,BR003,Premium,2026-07-14 00:00:00,2026-04-24 00:00:00,False
+C0035,Kagiso,Zulu,1988-10-19,Soweto,Gauteng,BR001,Student,2023-08-22 00:00:00,2026-12-14 00:00:00,False
+C0036,Naledi,Khumalo,1987-10-27,Tembisa,Gauteng,BR007,Premium,2026-03-20 00:00:00,2026-10-04 00:00:00,False
+C0037,Themba,Maseko,1971-12-16,Polokwane,Limpopo,BR006,Everyday,2024-12-27 00:00:00,2026-03-19 00:00:00,True
+C0038,Ayanda,Naidoo,1960-09-19,Mbombela,Mpumalanga,BR010,Small Business,2025-02-16 00:00:00,2026-06-12 00:00:00,True
+C0039,Zanele,Botha,2012-08-30,Midrand,Gauteng,BR010,Small Business,2022-03-30 00:00:00,2026-09-21 00:00:00,True
+C0040,Zanele,Naidoo,1964-03-21,Cape Town,Western Cape,BR007,Premium,2024-04-24 00:00:00,2026-09-22 00:00:00,True
+C0041,Lerato,Mokoena,1971-08-28,Sandton,Gauteng,BR011,Premium,2026-01-07 00:00:00,2026-10-28 00:00:00,True
+C0042,Bongani,Ndlovu,1970-05-18,Polokwane,Limpopo,BR007,Everyday,2022-01-02 00:00:00,2026-11-13 00:00:00,False
+C0043,Themba,Botha,1987-07-23,Sandton,Gauteng,BR004,Small Business,2023-09-06 00:00:00,2026-08-20 00:00:00,False
+C0044,Ayanda,Maseko,1982-08-16,Sandton,Gauteng,BR007,Premium,2026-03-27 00:00:00,2026-12-06 00:00:00,True
+C0045,Palesa,Maseko,1967-08-19,Tembisa,Gauteng,BR007,Small Business,2024-08-19 00:00:00,2026-11-24 00:00:00,True
+C0046,Bongani,Mthembu,1975-07-22,Tembisa,Gauteng,BR010,Premium,2023-05-04 00:00:00,2026-11-16 00:00:00,False
+C0047,Sibusiso,Botha,2003-01-20,Soweto,Gauteng,BR012,Premium,2023-03-08 00:00:00,2026-03-22 00:00:00,True
+C0048,Karabo,Radebe,1991-07-22,Tembisa,Gauteng,BR007,Everyday,2025-12-01 00:00:00,2026-02-16 00:00:00,True
+C0049,Kagiso,Dlamini,1987-06-14,Mbombela,Mpumalanga,BR010,Everyday,2026-07-21 00:00:00,2026-05-03 00:00:00,False
+C0050,Kabelo,Jacobs,1987-01-26,Midrand,Gauteng,BR010,Small Business,2024-09-25 00:00:00,2026-10-12 00:00:00,False
+C0051,Palesa,Naidoo,1997-09-11,Mbombela,Mpumalanga,BR007,Everyday,2023-04-16 00:00:00,2026-04-10 00:00:00,False
+C0052,Lindiwe,Jacobs,1984-08-11,Johannesburg,Gauteng,BR012,Student,2023-02-04 00:00:00,2026-01-11 00:00:00,True
+C0053,Lerato,Mokoena,2009-11-17,Cape Town,Western Cape,BR006,Everyday,2022-10-29 00:00:00,2026-04-08 00:00:00,True
+C0054,Sipho,Nkosi,1977-09-02,Durban,KwaZulu-Natal,BR001,Small Business,2025-04-24 00:00:00,2026-05-03 00:00:00,True
+C0055,Tumelo,Nkosi,2011-05-16,Midrand,Gauteng,BR007,Small Business,2023-12-13 00:00:00,2026-01-17 00:00:00,False
+C0056,Nandi,Dlamini,1992-04-13,Polokwane,Limpopo,BR011,Small Business,2025-12-31 00:00:00,2026-02-19 00:00:00,True
+C0057,Ayanda,Zulu,1972-06-29,Soweto,Gauteng,BR006,Small Business,2025-09-06 00:00:00,2026-12-06 00:00:00,True
+C0058,Nomsa,Botha,1971-07-29,Polokwane,Limpopo,BR008,Student,2024-04-07 00:00:00,2026-01-19 00:00:00,False
+C0059,Naledi,Jacobs,1995-02-27,Sandton,Gauteng,BR011,Small Business,2022-11-17 00:00:00,2026-05-17 00:00:00,False
+C0060,Tshepo,Maseko,2012-06-21,Cape Town,Western Cape,BR010,Premium,2025-03-17 00:00:00,2026-04-21 00:00:00,False
+C0061,Palesa,Mokoena,1961-08-22,Soweto,Gauteng,BR006,Student,2025-12-30 00:00:00,2026-04-11 00:00:00,False
+C0062,Lindiwe,Radebe,1999-10-04,Johannesburg,Gauteng,BR003,Premium,2023-04-15 00:00:00,2026-02-13 00:00:00,True
+C0063,Palesa,Mokoena,1999-04-18,Polokwane,Limpopo,BR012,Small Business,2024-08-30 00:00:00,2026-10-26 00:00:00,True
+C0064,Nomsa,Molefe,2009-06-17,Pretoria,Gauteng,BR009,Premium,2025-02-28 00:00:00,2026-07-22 00:00:00,False
+C0065,Lerato,Mahlangu,1976-11-04,Cape Town,Western Cape,BR003,Premium,2024-06-29 00:00:00,2026-10-20 00:00:00,True
+C0066,Mpho,Dlamini,2006-03-05,Midrand,Gauteng,BR010,Everyday,2022-04-02 00:00:00,2026-06-29 00:00:00,False
+C0067,Tumelo,Zulu,1998-12-09,Mbombela,Mpumalanga,BR004,Premium,2022-12-04 00:00:00,2026-09-28 00:00:00,True
+C0068,Thabo,Ndlovu,2004-11-24,Polokwane,Limpopo,BR011,Premium,2025-01-03 00:00:00,2026-11-01 00:00:00,False
+C0069,Ayanda,Dlamini,1999-08-02,Soweto,Gauteng,BR006,Student,2023-09-18 00:00:00,2026-02-23 00:00:00,True
+C0070,Sipho,Mokoena,1971-05-16,Tembisa,Gauteng,BR009,Student,2025-06-16 00:00:00,2026-02-07 00:00:00,True
+C0071,Tumelo,Ndlovu,1962-04-28,Tembisa,Gauteng,BR003,Small Business,2026-05-15 00:00:00,2026-06-13 00:00:00,False
+C0072,Zanele,Mahlangu,2004-06-15,Mbombela,Mpumalanga,BR009,Everyday,2026-02-23 00:00:00,2026-08-05 00:00:00,True
+C0073,Nandi,Ndlovu,2011-04-24,Durban,KwaZulu-Natal,BR011,Premium,2024-11-22 00:00:00,2026-11-20 00:00:00,True
+C0074,Ayanda,Radebe,2005-03-04,Midrand,Gauteng,BR004,Student,2026-02-24 00:00:00,2026-11-08 00:00:00,True
+C0075,Kagiso,Khumalo,2006-09-08,Cape Town,Western Cape,BR007,Small Business,2025-09-08 00:00:00,2026-02-03 00:00:00,False
+C0076,Refilwe,Naidoo,2008-09-14,Johannesburg,Gauteng,BR002,Small Business,2022-12-10 00:00:00,2026-05-25 00:00:00,True
+C0077,Ayanda,Mthembu,1985-08-18,Soweto,Gauteng,BR004,Everyday,2024-04-28 00:00:00,2026-10-11 00:00:00,False
+C0078,Themba,Nkosi,1983-02-06,Cape Town,Western Cape,BR006,Student,2024-03-12 00:00:00,2026-03-13 00:00:00,True
+C0079,Sibusiso,Naidoo,2002-05-07,Midrand,Gauteng,BR012,Premium,2024-07-21 00:00:00,2026-06-25 00:00:00,False
+C0080,Lindiwe,Khumalo,2000-04-26,Tembisa,Gauteng,BR005,Everyday,2025-01-05 00:00:00,2026-04-13 00:00:00,True
+C0081,Sibusiso,Ndlovu,1992-12-09,Midrand,Gauteng,BR007,Everyday,2022-10-26 00:00:00,2026-11-11 00:00:00,False
+C0082,Lerato,Radebe,1964-07-09,Mbombela,Mpumalanga,BR010,Small Business,2026-03-29 00:00:00,2026-02-17 00:00:00,True
+C0083,Naledi,Molefe,2005-12-29,Sandton,Gauteng,BR003,Premium,2023-02-11 00:00:00,2026-06-22 00:00:00,False
+C0084,Zanele,Khumalo,1960-06-22,Johannesburg,Gauteng,BR002,Student,2023-10-23 00:00:00,2026-01-08 00:00:00,True
+C0085,Palesa,Botha,2009-06-23,Sandton,Gauteng,BR002,Everyday,2023-07-18 00:00:00,2026-08-13 00:00:00,True
+C0086,Nandi,Molefe,1987-07-27,Midrand,Gauteng,BR012,Everyday,2024-07-25 00:00:00,2026-11-22 00:00:00,True
+C0087,Kagiso,Khumalo,1975-06-12,Polokwane,Limpopo,BR006,Small Business,2025-05-04 00:00:00,2026-07-12 00:00:00,True
+C0088,Ayanda,Pillay,2000-04-16,Tembisa,Gauteng,BR006,Premium,2024-07-15 00:00:00,2026-11-16 00:00:00,False
+C0089,Lerato,Ndlovu,2002-10-23,Polokwane,Limpopo,BR004,Everyday,2024-09-27 00:00:00,2026-10-13 00:00:00,True
+C0090,Bongani,Pillay,1989-03-10,Mbombela,Mpumalanga,BR011,Premium,2025-09-06 00:00:00,2026-07-30 00:00:00,False
+C0091,Zanele,Molefe,1990-08-17,Sandton,Gauteng,BR010,Small Business,2022-06-22 00:00:00,2026-07-15 00:00:00,False
+C0092,Lerato,Zulu,1982-04-04,Tembisa,Gauteng,BR007,Everyday,2026-06-14 00:00:00,2026-11-26 00:00:00,True
+C0093,Bongani,Dlamini,1982-01-20,Soweto,Gauteng,BR002,Everyday,2022-03-12 00:00:00,2026-04-19 00:00:00,False
+C0094,Kabelo,Naidoo,2010-06-09,Johannesburg,Gauteng,BR012,Premium,2025-05-21 00:00:00,2026-04-24 00:00:00,False
+C0095,Bongani,Mahlangu,1984-09-29,Sandton,Gauteng,BR011,Small Business,2023-09-13 00:00:00,2026-03-02 00:00:00,True
+C0096,Tshepo,Mahlangu,1970-12-06,Midrand,Gauteng,BR010,Everyday,2022-05-07 00:00:00,2026-10-22 00:00:00,True
+C0097,Nomsa,Botha,1991-07-30,Midrand,Gauteng,BR004,Premium,2022-11-23 00:00:00,2026-12-05 00:00:00,False
+C0098,Lerato,Mthembu,1996-03-07,Johannesburg,Gauteng,BR009,Student,2022-11-10 00:00:00,2026-09-17 00:00:00,False
+C0099,Sipho,Jacobs,2006-11-25,Midrand,Gauteng,BR006,Everyday,2026-07-12 00:00:00,2026-04-25 00:00:00,True
+C0100,Ayanda,Molefe,1960-07-25,Sandton,Gauteng,BR006,Small Business,2023-02-01 00:00:00,2026-05-31 00:00:00,True
+C0003,Duplicate,Radebe,2006-12-16,Soweto,Gauteng,BR008,Small Business,2022-08-30 00:00:00,2026-10-28 00:00:00,False

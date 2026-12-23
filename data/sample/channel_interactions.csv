@@ -1,0 +1,502 @@
+interaction_id,customer_id,interaction_ts,channel,interaction_type,duration_minutes,outcome,branch_id,agent_id,device_type
+I00001,C0066,2026-12-06 02:12:00,CALL_CENTRE,Password reset,13,Escalated,,AG024,Agent desktop
+I00002,C0097,2026-10-02 16:12:00,MOBILE_APP,Card dispute,18,Completed,,,Teller terminal
+I00003,C0095,2026-11-25 20:11:00,ATM,Cash withdrawal,15,Completed,,,Android
+I00004,C0093,2026-10-20 23:05:00,ATM,Payment query,27,Completed,,,Unknown
+I00005,C9999,2026-10-15 05:25:00,BRANCH,Password reset,24,Abandoned,BR002,AG025,iOS
+I00006,C0020,2026-12-07 05:01:00,ATM,Card dispute,39,Completed,,,ATM
+I00007,C0074,2026-11-10 20:49:00,WEB_BANKING,Password reset,4,Completed,,,Android
+I00008,C0073,2026-11-03 09:28:00,MOBILE_APP,Card dispute,36,Completed,,,ATM
+I00009,C0036,2026-11-10 02:24:00,WEB_BANKING,Account opening,-5,Completed,,,Unknown
+I00010,C0061,2026-10-10 23:06:00,WEB_BANKING,Account opening,19,Escalated,,,Unknown
+I00011,C0070,2026-10-30 14:47:00,MOBILE_APP,Cash withdrawal,28,Completed,,,Desktop
+I00012,C0093,2026-11-12 08:39:00,MOBILE_APP,Loan enquiry,11,Completed,,,Desktop
+I00013,C0066,2026-12-05 21:09:00,WEB_BANKING,Password reset,5,Completed,,,ATM
+I00014,C0073,2026-10-21 00:16:00,TELEPATHY,Change personal details,25,Completed,,,Android
+I00015,C0005,2026-12-03 08:09:00,WEB_BANKING,Password reset,18,Completed,,,Teller terminal
+I00016,C0098,2026-12-05 00:01:00,WEB_BANKING,Loan enquiry,4,Completed,,,iOS
+I00017,C0061,2026-11-10 05:47:00,ATM,Change personal details,12,Completed,,,iOS
+I00018,C0061,2026-12-10 19:45:00,ATM,Card dispute,10,Completed,,,iOS
+I00019,C0015,2026-10-19 09:39:00,MOBILE_APP,Change personal details,23,Abandoned,,,iOS
+I00020,C0082,2026-10-26 15:09:00,MOBILE_APP,Change personal details,6,Escalated,,,Unknown
+I00021,C0020,2026-10-24 23:10:00,BRANCH,Password reset,18,UNKNOWN,BR002,AG017,Teller terminal
+I00022,C0093,2026-12-08 18:34:00,ATM,Payment query,19,Completed,,,iOS
+I00023,C0057,2026-11-12 02:17:00,MOBILE_APP,Account opening,34,Completed,,,iOS
+I00024,C0071,2026-10-29 11:02:00,CALL_CENTRE,Change personal details,26,Completed,,AG005,Agent desktop
+I00025,C0058,2026-10-01 14:35:00,ATM,Loan enquiry,4,Completed,,,Teller terminal
+I00026,C0028,2026-11-09 19:12:00,ATM,Cash withdrawal,41,Completed,,,ATM
+I00027,C0076,2026-10-18 21:30:00,MOBILE_APP,Loan enquiry,31,Completed,,,Desktop
+I00028,C0071,2026-11-18 16:19:00,CALL_CENTRE,Payment query,24,Escalated,,AG016,Agent desktop
+I00029,C0007,2026-12-01 14:00:00,WEB_BANKING,Loan enquiry,28,Abandoned,,,Android
+I00030,C0097,2026-11-03 03:48:00,WEB_BANKING,Balance enquiry,6,Escalated,,,iOS
+I00031,C0044,2026-11-15 06:49:00,BRANCH,Loan enquiry,34,Failed,BR007,AG029,ATM
+I00032,C0021,2026-10-06 14:37:00,WEB_BANKING,Change personal details,32,Completed,,,Unknown
+I00033,C0088,2026-10-07 10:53:00,BRANCH,Account opening,37,Escalated,BR006,AG007,ATM
+I00034,C0050,2026-12-06 16:01:00,MOBILE_APP,Loan enquiry,40,Completed,,,ATM
+I00035,C0043,2026-10-03 10:48:00,MOBILE_APP,Change personal details,43,Abandoned,,,ATM
+I00036,C0036,2026-11-27 08:19:00,WEB_BANKING,Cash withdrawal,26,Failed,,,Teller terminal
+I00037,C0098,2026-12-07 04:12:00,MOBILE_APP,Change personal details,38,Completed,,,ATM
+I00038,C0048,2026-11-09 16:27:00,MOBILE_APP,Account opening,10,Completed,,,ATM
+I00039,C0039,2026-12-11 06:28:00,ATM,Balance enquiry,24,Completed,,,ATM
+I00040,C0071,2026-12-05 18:03:00,MOBILE_APP,Card dispute,32,Completed,,,iOS
+I00041,C0028,2026-12-01 03:01:00,MOBILE_APP,Change personal details,2,Completed,,,Desktop
+I00042,C0078,2026-11-22 20:27:00,MOBILE_APP,Cash withdrawal,2,Escalated,,,iOS
+I00043,C0061,2026-11-14 22:59:00,MOBILE_APP,Change personal details,10,Abandoned,,,iOS
+I00044,C0020,2026-11-14 20:27:00,MOBILE_APP,Cash withdrawal,16,Completed,,,Unknown
+I00045,C0048,2026-10-06 16:59:00,CALL_CENTRE,Card dispute,20,Completed,,AG019,Agent desktop
+I00046,C0063,2026-12-10 11:26:00,MOBILE_APP,Payment query,15,Completed,,,Teller terminal
+I00047,C0059,2026-11-18 18:17:00,CALL_CENTRE,Password reset,44,Abandoned,,AG002,Agent desktop
+I00048,C0006,2026-11-03 09:13:00,CALL_CENTRE,Cash withdrawal,23,Completed,,AG028,Agent desktop
+I00049,C0048,2026-11-20 11:54:00,WEB_BANKING,Payment query,3,Completed,,,Unknown
+I00050,C0016,2026-11-27 18:41:00,ATM,Password reset,37,Completed,,,Unknown
+I00051,C0085,2026-10-02 12:32:00,MOBILE_APP,Account opening,37,Completed,,,Android
+I00052,C0051,2026-10-10 19:06:00,ATM,Password reset,2,Completed,,,Teller terminal
+I00053,C0051,2026-10-22 23:17:00,WEB_BANKING,Loan enquiry,31,Completed,,,iOS
+I00054,C0094,2026-11-02 05:14:00,ATM,Card dispute,31,Completed,,,Unknown
+I00055,C0035,2026-11-22 15:25:00,ATM,Loan enquiry,15,Escalated,,,Unknown
+I00056,C0085,2026-12-09 07:31:00,MOBILE_APP,Payment query,29,Failed,,,Desktop
+I00057,C0025,2026-10-26 13:43:00,ATM,Balance enquiry,23,Completed,,,Teller terminal
+I00058,C0098,2026-11-27 22:48:00,ATM,Balance enquiry,36,Completed,,,ATM
+I00059,C0036,2026-10-01 03:24:00,MOBILE_APP,Card dispute,11,Completed,,,Unknown
+I00060,C0084,2026-11-08 13:24:00,BRANCH,Payment query,9,Completed,BR002,AG002,ATM
+I00061,C0082,2026-10-31 07:33:00,CALL_CENTRE,Payment query,6,Completed,,AG028,Agent desktop
+I00062,C0078,2026-11-22 18:53:00,WEB_BANKING,Password reset,32,Completed,,,Desktop
+I00063,C0024,2026-10-09 01:52:00,WEB_BANKING,Password reset,28,Escalated,,,Unknown
+I00064,C0025,2026-11-12 17:27:00,MOBILE_APP,Password reset,7,Abandoned,,,ATM
+I00065,C0043,2026-11-21 06:20:00,ATM,Balance enquiry,16,Completed,,,Android
+I00066,C0048,2026-11-06 12:20:00,ATM,Account opening,39,Completed,,,Unknown
+I00067,C0003,2026-11-16 13:01:00,CALL_CENTRE,Cash withdrawal,22,Completed,,AG004,Agent desktop
+I00068,C0044,2026-12-06 00:20:00,ATM,Payment query,6,Escalated,,,Android
+I00069,C0067,2026-10-28 14:13:00,MOBILE_APP,Cash withdrawal,3,Completed,,,Teller terminal
+I00070,C0015,2026-10-27 23:23:00,MOBILE_APP,Cash withdrawal,17,Escalated,,,Unknown
+I00071,C0017,2026-11-17 22:42:00,WEB_BANKING,Password reset,13,Failed,,,ATM
+I00072,C0091,2026-10-08 07:24:00,MOBILE_APP,Balance enquiry,32,Completed,,,iOS
+I00073,C0037,2026-11-22 18:25:00,ATM,Payment query,1,Completed,,,Android
+I00074,C0088,2026-11-25 15:06:00,MOBILE_APP,Card dispute,41,Completed,,,Desktop
+I00075,C0072,2026-10-02 22:54:00,MOBILE_APP,Password reset,27,Completed,,,Unknown
+I00076,C0063,2026-11-05 23:40:00,MOBILE_APP,Payment query,7,Completed,,,Android
+I00077,C0096,2026-10-25 08:42:00,MOBILE_APP,Cash withdrawal,5,Completed,,,ATM
+I00078,C0016,2026-10-25 09:00:00,MOBILE_APP,Password reset,13,Completed,,,iOS
+I00079,C0085,2026-11-26 13:03:00,MOBILE_APP,Loan enquiry,17,Completed,,,Teller terminal
+I00080,C0068,2026-11-10 11:06:00,MOBILE_APP,Account opening,3,Completed,,,ATM
+I00081,C0096,2026-12-06 14:02:00,MOBILE_APP,Card dispute,19,Completed,,,iOS
+I00082,C0052,2026-11-28 03:44:00,MOBILE_APP,Card dispute,36,Completed,,,Desktop
+I00083,C0010,2026-10-23 13:53:00,MOBILE_APP,Account opening,40,Escalated,,,Teller terminal
+I00084,C0054,2026-12-09 21:06:00,WEB_BANKING,Change personal details,20,Abandoned,,,Desktop
+I00085,C0083,2026-10-03 10:50:00,BRANCH,Cash withdrawal,33,Completed,BR003,AG012,Teller terminal
+I00086,C0043,2026-11-21 05:09:00,MOBILE_APP,Loan enquiry,30,Abandoned,,,Android
+I00087,C0073,2026-10-29 03:12:00,MOBILE_APP,Account opening,12,Completed,,,Android
+I00088,C0039,2026-11-02 18:39:00,MOBILE_APP,Cash withdrawal,26,Completed,,,Teller terminal
+I00089,C0079,2026-10-16 06:22:00,MOBILE_APP,Card dispute,3,Abandoned,,,Desktop
+I00090,C0007,2026-10-08 08:02:00,MOBILE_APP,Account opening,4,Failed,,,Teller terminal
+I00091,C0065,2026-12-09 22:03:00,CALL_CENTRE,Payment query,36,Completed,,AG021,Agent desktop
+I00092,C0072,2026-11-07 20:44:00,WEB_BANKING,Password reset,16,Completed,,,Teller terminal
+I00093,C0050,2026-10-18 05:39:00,MOBILE_APP,Balance enquiry,16,Completed,,,iOS
+I00094,C0048,2026-10-27 22:53:00,ATM,Balance enquiry,21,Completed,,,Android
+I00095,C0008,2026-11-21 20:33:00,WEB_BANKING,Cash withdrawal,12,Completed,,,Android
+I00096,C0014,2026-11-22 01:17:00,MOBILE_APP,Card dispute,35,Completed,,,Android
+I00097,C0081,2026-11-30 04:23:00,WEB_BANKING,Cash withdrawal,3,Completed,,,Android
+I00098,C0050,2026-10-14 23:45:00,MOBILE_APP,Cash withdrawal,15,Escalated,,,Android
+I00099,C0024,2026-12-05 03:32:00,MOBILE_APP,Cash withdrawal,27,Completed,,,Android
+I00100,C0004,2026-10-20 18:12:00,BRANCH,Balance enquiry,3,Completed,BR012,AG011,iOS
+I00101,C0095,2026-10-11 10:55:00,ATM,Payment query,40,Escalated,,,Unknown
+I00102,C0018,2026-10-06 03:17:00,BRANCH,Balance enquiry,37,Failed,BR010,AG023,Teller terminal
+I00103,C0008,2026-11-10 11:36:00,ATM,Account opening,19,Completed,,,ATM
+I00104,C0034,2026-11-04 16:35:00,CALL_CENTRE,Password reset,24,Completed,,AG016,Agent desktop
+I00105,C0079,2026-10-30 14:48:00,MOBILE_APP,Cash withdrawal,6,Completed,,,Teller terminal
+I00106,C0031,2026-11-20 00:52:00,WEB_BANKING,Balance enquiry,13,Completed,,,Teller terminal
+I00107,C0071,2026-12-01 18:22:00,MOBILE_APP,Account opening,31,Completed,,,Unknown
+I00108,C0059,2026-10-12 14:04:00,WEB_BANKING,Account opening,10,Abandoned,,,iOS
+I00109,C0045,2026-11-02 08:34:00,MOBILE_APP,Balance enquiry,28,Completed,,,ATM
+I00110,C0092,2026-12-02 10:20:00,WEB_BANKING,Balance enquiry,5,Escalated,,,Android
+I00111,C0070,2026-11-04 12:02:00,CALL_CENTRE,Loan enquiry,44,Completed,,AG022,Agent desktop
+I00112,C0006,2026-11-24 15:37:00,ATM,Card dispute,40,Completed,,,iOS
+I00113,C0083,2026-10-13 23:40:00,CALL_CENTRE,Payment query,13,Completed,,AG009,Agent desktop
+I00114,C0079,2026-10-12 19:46:00,WEB_BANKING,Account opening,15,Abandoned,,,iOS
+I00115,C0066,2026-10-03 08:06:00,WEB_BANKING,Cash withdrawal,14,Completed,,,Android
+I00116,C0011,2026-12-03 12:56:00,ATM,Cash withdrawal,19,Completed,,,Desktop
+I00117,C0079,2026-11-25 21:21:00,CALL_CENTRE,Cash withdrawal,19,Abandoned,,AG003,Agent desktop
+I00118,C0078,2026-10-18 08:52:00,CALL_CENTRE,Change personal details,5,Completed,,AG018,Agent desktop
+I00119,C0010,2026-11-12 01:24:00,WEB_BANKING,Cash withdrawal,29,Completed,,,iOS
+I00120,C0059,2026-11-21 07:50:00,ATM,Card dispute,26,Completed,,,ATM
+I00121,C0006,2026-10-29 09:58:00,MOBILE_APP,Cash withdrawal,22,Completed,,,Unknown
+I00122,C0003,2026-10-26 13:53:00,CALL_CENTRE,Card dispute,17,Completed,,AG019,Agent desktop
+I00123,C0090,2026-11-29 03:15:00,WEB_BANKING,Payment query,10,Escalated,,,Desktop
+I00124,C0047,2026-10-11 01:42:00,BRANCH,Card dispute,8,Completed,BR012,AG019,Teller terminal
+I00125,C0035,2026-10-06 03:50:00,CALL_CENTRE,Card dispute,10,Completed,,AG010,Agent desktop
+I00126,C0033,2026-11-18 01:19:00,WEB_BANKING,Payment query,28,Completed,,,Android
+I00127,C0087,2026-12-07 00:47:00,ATM,Password reset,11,Completed,,,Unknown
+I00128,C0061,2026-11-27 06:11:00,ATM,Change personal details,23,Completed,,,Unknown
+I00129,C0079,2026-12-08 17:19:00,MOBILE_APP,Change personal details,38,Completed,,,iOS
+I00130,C0072,2026-11-24 00:42:00,CALL_CENTRE,Password reset,7,Completed,,AG004,Agent desktop
+I00131,C0058,2026-11-21 15:20:00,MOBILE_APP,Change personal details,24,Escalated,,,Desktop
+I00132,C0088,2026-11-24 10:34:00,ATM,Account opening,12,Completed,,,Desktop
+I00133,C0047,2026-12-04 11:35:00,WEB_BANKING,Card dispute,19,Completed,,,iOS
+I00134,C0081,2026-12-08 19:29:00,MOBILE_APP,Loan enquiry,38,Completed,,,ATM
+I00135,C0021,2026-10-02 22:35:00,WEB_BANKING,Account opening,2,Escalated,,,iOS
+I00136,C0100,2026-11-23 18:03:00,CALL_CENTRE,Change personal details,22,Escalated,,AG009,Agent desktop
+I00137,C0048,2026-11-07 13:10:00,MOBILE_APP,Password reset,35,Completed,,,Unknown
+I00138,C0060,2026-11-17 17:27:00,ATM,Payment query,18,Completed,,,Teller terminal
+I00139,C0023,2026-10-25 22:33:00,CALL_CENTRE,Balance enquiry,35,Completed,,AG008,Agent desktop
+I00140,C0036,2026-10-09 02:55:00,MOBILE_APP,Change personal details,30,Completed,,,Android
+I00141,C0052,2026-11-23 14:12:00,CALL_CENTRE,Payment query,6,Completed,,AG009,Agent desktop
+I00142,C0003,2026-12-13 06:34:00,WEB_BANKING,Card dispute,43,Abandoned,,,Android
+I00143,C0002,2026-10-15 20:40:00,CALL_CENTRE,Account opening,22,Abandoned,,AG024,Agent desktop
+I00144,C0009,2026-11-04 08:30:00,BRANCH,Balance enquiry,11,Completed,BR009,AG021,iOS
+I00145,C0047,2026-10-10 22:11:00,CALL_CENTRE,Change personal details,24,Completed,,AG008,Agent desktop
+I00146,C0100,2026-11-11 17:33:00,MOBILE_APP,Payment query,17,Completed,,,Android
+I00147,C0074,2026-11-13 16:16:00,MOBILE_APP,Balance enquiry,11,Completed,,,Unknown
+I00148,C0081,2026-10-05 12:34:00,MOBILE_APP,Balance enquiry,14,Completed,,,Android
+I00149,C0064,2026-11-17 13:46:00,ATM,Password reset,12,Completed,,,iOS
+I00150,C0051,2026-10-02 23:45:00,MOBILE_APP,Cash withdrawal,6,Completed,,,Unknown
+I00151,C0009,2026-11-29 10:01:00,MOBILE_APP,Cash withdrawal,29,Completed,,,Teller terminal
+I00152,C0031,2026-10-30 00:36:00,MOBILE_APP,Cash withdrawal,28,Abandoned,,,Android
+I00153,C0053,2026-12-12 12:18:00,CALL_CENTRE,Card dispute,17,Completed,,AG015,Agent desktop
+I00154,C0006,2026-11-25 04:15:00,ATM,Cash withdrawal,22,Completed,,,Unknown
+I00155,C0068,2026-10-20 23:18:00,MOBILE_APP,Payment query,28,Completed,,,Unknown
+I00156,C0060,2026-12-07 18:18:00,BRANCH,Password reset,26,Completed,BR010,AG012,Desktop
+I00157,C0033,2026-10-29 20:19:00,WEB_BANKING,Payment query,31,Completed,,,Unknown
+I00158,C0068,2026-10-03 17:26:00,MOBILE_APP,Payment query,40,Escalated,,,Android
+I00159,C0099,2026-11-08 12:43:00,WEB_BANKING,Balance enquiry,18,Completed,,,Teller terminal
+I00160,C0045,2026-10-20 19:19:00,ATM,Balance enquiry,5,Completed,,,iOS
+I00161,C0045,2026-10-29 16:35:00,ATM,Account opening,14,Completed,,,Unknown
+I00162,C0052,2026-11-13 04:02:00,ATM,Balance enquiry,41,Completed,,,ATM
+I00163,C0041,2026-11-07 19:53:00,WEB_BANKING,Balance enquiry,10,Completed,,,Unknown
+I00164,C0058,2026-11-14 19:25:00,CALL_CENTRE,Cash withdrawal,13,Completed,,AG004,Agent desktop
+I00165,C0009,2026-12-01 11:50:00,MOBILE_APP,Password reset,36,Completed,,,Android
+I00166,C0099,2026-10-21 16:32:00,ATM,Loan enquiry,30,Escalated,,,Teller terminal
+I00167,C0004,2026-10-22 14:55:00,MOBILE_APP,Balance enquiry,19,Completed,,,Android
+I00168,C0039,2026-10-30 06:32:00,ATM,Payment query,4,Completed,,,Unknown
+I00169,C0054,2026-10-18 01:33:00,ATM,Balance enquiry,17,Completed,,,Unknown
+I00170,C0036,2026-10-04 01:06:00,WEB_BANKING,Change personal details,2,Completed,,,Unknown
+I00171,C0033,2026-10-28 12:42:00,WEB_BANKING,Card dispute,17,Completed,,,Android
+I00172,C0100,2026-10-14 00:56:00,CALL_CENTRE,Loan enquiry,31,Completed,,AG026,Agent desktop
+I00173,C0004,2026-11-19 08:12:00,WEB_BANKING,Password reset,2,Abandoned,,,Desktop
+I00174,C0097,2026-12-09 13:05:00,MOBILE_APP,Balance enquiry,20,Completed,,,Android
+I00175,C0037,2026-11-21 06:30:00,BRANCH,Card dispute,38,Completed,BR006,AG001,ATM
+I00176,C0012,2026-10-04 16:04:00,WEB_BANKING,Change personal details,22,Abandoned,,,ATM
+I00177,C0089,2026-11-11 23:14:00,ATM,Change personal details,27,Completed,,,iOS
+I00178,C0069,2026-10-18 10:29:00,WEB_BANKING,Account opening,41,Completed,,,Desktop
+I00179,C0055,2026-11-23 15:15:00,WEB_BANKING,Payment query,3,Completed,,,iOS
+I00180,C0071,2026-11-03 05:14:00,ATM,Card dispute,27,Completed,,,Android
+I00181,C0013,2026-10-13 17:11:00,MOBILE_APP,Change personal details,12,Completed,,,Android
+I00182,C0064,2026-11-10 03:03:00,ATM,Account opening,19,Completed,,,ATM
+I00183,C0081,2026-11-06 15:09:00,WEB_BANKING,Password reset,29,Completed,,,Unknown
+I00184,C0032,2026-10-02 04:06:00,MOBILE_APP,Card dispute,44,Completed,,,Teller terminal
+I00185,C0028,2026-11-24 22:05:00,BRANCH,Card dispute,28,Completed,BR004,AG011,Desktop
+I00186,C0006,2026-10-18 19:56:00,ATM,Change personal details,19,Abandoned,,,Android
+I00187,C0009,2026-11-10 13:54:00,MOBILE_APP,Loan enquiry,30,Completed,,,Android
+I00188,C0083,2026-11-27 06:44:00,MOBILE_APP,Loan enquiry,27,Completed,,,iOS
+I00189,C0096,2026-12-12 07:12:00,BRANCH,Change personal details,19,Completed,BR010,AG025,Teller terminal
+I00190,C0031,2026-11-17 16:07:00,MOBILE_APP,Balance enquiry,1,Completed,,,Teller terminal
+I00191,C0087,2026-11-09 08:49:00,ATM,Balance enquiry,40,Escalated,,,ATM
+I00192,C0066,2026-11-17 07:04:00,MOBILE_APP,Balance enquiry,11,Completed,,,Unknown
+I00193,C0072,2026-11-27 06:05:00,CALL_CENTRE,Balance enquiry,26,Completed,,AG006,Agent desktop
+I00194,C0013,2026-11-19 12:05:00,WEB_BANKING,Balance enquiry,13,Abandoned,,,Desktop
+I00195,C0077,2026-10-10 14:12:00,WEB_BANKING,Account opening,40,Escalated,,,Teller terminal
+I00196,C0055,2026-10-29 10:13:00,MOBILE_APP,Change personal details,34,Abandoned,,,iOS
+I00197,C0061,2026-10-14 05:16:00,CALL_CENTRE,Balance enquiry,13,Completed,,AG024,Agent desktop
+I00198,C0061,2026-10-30 05:31:00,WEB_BANKING,Balance enquiry,10,Completed,,,Unknown
+I00199,C0063,2026-10-15 21:59:00,BRANCH,Cash withdrawal,15,Abandoned,BR012,AG005,iOS
+I00200,C0039,2026-10-14 14:00:00,CALL_CENTRE,Balance enquiry,32,Abandoned,,AG024,Agent desktop
+I00201,C0003,2026-10-28 02:51:00,BRANCH,Password reset,35,Completed,BR008,AG029,iOS
+I00202,C0064,2026-10-24 07:35:00,MOBILE_APP,Card dispute,12,Abandoned,,,Android
+I00203,C0005,2026-10-22 17:42:00,MOBILE_APP,Payment query,12,Escalated,,,Teller terminal
+I00204,C0079,2026-11-10 04:56:00,WEB_BANKING,Balance enquiry,8,Completed,,,Android
+I00205,C0083,2026-10-29 18:08:00,ATM,Loan enquiry,33,Escalated,,,Unknown
+I00206,C0090,2026-11-15 15:18:00,WEB_BANKING,Account opening,23,Escalated,,,Desktop
+I00207,C0024,2026-12-12 14:01:00,MOBILE_APP,Cash withdrawal,5,Completed,,,iOS
+I00208,C0067,2026-10-04 00:57:00,CALL_CENTRE,Change personal details,41,Completed,,AG018,Agent desktop
+I00209,C0020,2026-10-24 10:42:00,MOBILE_APP,Password reset,2,Escalated,,,Unknown
+I00210,C0040,2026-10-18 15:13:00,MOBILE_APP,Payment query,39,Abandoned,,,iOS
+I00211,C0066,2026-10-14 06:06:00,BRANCH,Card dispute,25,Completed,BR010,AG015,ATM
+I00212,C0016,2026-11-10 10:41:00,ATM,Card dispute,2,Escalated,,,Android
+I00213,C0015,2026-11-19 06:47:00,MOBILE_APP,Account opening,4,Escalated,,,Android
+I00214,C0060,2026-12-11 18:13:00,MOBILE_APP,Loan enquiry,24,Abandoned,,,iOS
+I00215,C0071,2026-10-21 10:06:00,CALL_CENTRE,Password reset,4,Completed,,AG007,Agent desktop
+I00216,C0061,2026-10-27 06:12:00,CALL_CENTRE,Payment query,43,Completed,,AG012,Agent desktop
+I00217,C0004,2026-10-11 07:01:00,MOBILE_APP,Password reset,7,Completed,,,Teller terminal
+I00218,C0089,2026-11-15 12:03:00,MOBILE_APP,Loan enquiry,3,Completed,,,Unknown
+I00219,C0053,2026-12-05 07:32:00,MOBILE_APP,Loan enquiry,38,Completed,,,iOS
+I00220,C0010,2026-11-29 12:49:00,ATM,Password reset,40,Completed,,,Teller terminal
+I00221,C0013,2026-10-22 11:36:00,MOBILE_APP,Balance enquiry,37,Completed,,,ATM
+I00222,C0023,2026-11-01 01:37:00,ATM,Loan enquiry,27,Completed,,,iOS
+I00223,C0023,2026-12-14 02:53:00,MOBILE_APP,Card dispute,3,Completed,,,Desktop
+I00224,C0060,2026-12-11 03:10:00,ATM,Change personal details,36,Escalated,,,Desktop
+I00225,C0065,2026-12-14 19:51:00,MOBILE_APP,Password reset,22,Completed,,,Android
+I00226,C0053,2026-11-27 22:42:00,MOBILE_APP,Payment query,11,Completed,,,Teller terminal
+I00227,C0075,2026-10-21 21:49:00,ATM,Card dispute,26,Completed,,,Teller terminal
+I00228,C0034,2026-10-06 03:50:00,ATM,Password reset,12,Completed,,,Desktop
+I00229,C0057,2026-11-03 11:24:00,ATM,Account opening,22,Completed,,,iOS
+I00230,C0078,2026-10-14 12:18:00,WEB_BANKING,Loan enquiry,34,Completed,,,Desktop
+I00231,C0008,2026-11-03 06:27:00,ATM,Payment query,22,Completed,,,ATM
+I00232,C0033,2026-11-18 00:01:00,MOBILE_APP,Change personal details,3,Completed,,,Desktop
+I00233,C0050,2026-11-04 15:27:00,BRANCH,Card dispute,37,Completed,BR010,AG001,iOS
+I00234,C0017,2026-11-08 09:56:00,CALL_CENTRE,Balance enquiry,35,Completed,,AG013,Agent desktop
+I00235,C0096,2026-12-06 01:42:00,CALL_CENTRE,Payment query,10,Escalated,,AG030,Agent desktop
+I00236,C0034,2026-11-19 05:26:00,WEB_BANKING,Balance enquiry,1,Completed,,,iOS
+I00237,C0014,2026-11-26 23:29:00,ATM,Account opening,32,Completed,,,Teller terminal
+I00238,C0044,2026-10-19 21:52:00,MOBILE_APP,Card dispute,17,Escalated,,,ATM
+I00239,C0056,2026-12-04 03:30:00,CALL_CENTRE,Loan enquiry,7,Completed,,AG003,Agent desktop
+I00240,C0094,2026-11-14 17:15:00,WEB_BANKING,Loan enquiry,31,Completed,,,Teller terminal
+I00241,C0097,2026-10-17 07:24:00,MOBILE_APP,Password reset,32,Completed,,,Unknown
+I00242,C0008,2026-11-28 22:59:00,WEB_BANKING,Payment query,19,Completed,,,Desktop
+I00243,C0013,2026-12-02 17:40:00,BRANCH,Change personal details,29,Completed,BR011,AG015,Desktop
+I00244,C0068,2026-11-10 00:26:00,BRANCH,Account opening,39,Completed,BR011,AG001,Unknown
+I00245,C0075,2026-11-06 15:41:00,CALL_CENTRE,Password reset,44,Completed,,AG018,Agent desktop
+I00246,C0005,2026-11-28 21:45:00,MOBILE_APP,Balance enquiry,15,Completed,,,ATM
+I00247,C0005,2026-12-01 21:49:00,ATM,Card dispute,19,Completed,,,iOS
+I00248,C0014,2026-10-26 09:55:00,BRANCH,Account opening,7,Completed,BR002,AG023,iOS
+I00249,C0091,2026-11-16 04:21:00,ATM,Balance enquiry,39,Failed,,,Teller terminal
+I00250,C0016,2026-10-26 13:45:00,MOBILE_APP,Cash withdrawal,3,Completed,,,Android
+I00251,C0099,2026-11-07 23:42:00,ATM,Payment query,38,Escalated,,,ATM
+I00252,C0093,2026-11-27 10:11:00,WEB_BANKING,Account opening,15,Completed,,,Teller terminal
+I00253,C0067,2026-10-05 16:34:00,CALL_CENTRE,Payment query,19,Abandoned,,AG022,Agent desktop
+I00254,C0038,2026-10-27 06:49:00,ATM,Password reset,22,Completed,,,ATM
+I00255,C0013,2026-11-03 03:56:00,WEB_BANKING,Balance enquiry,40,Completed,,,Desktop
+I00256,C0093,2026-10-02 12:58:00,WEB_BANKING,Payment query,40,Completed,,,iOS
+I00257,C0070,2026-11-14 10:34:00,MOBILE_APP,Payment query,11,Failed,,,ATM
+I00258,C0047,2026-11-05 03:20:00,MOBILE_APP,Account opening,10,Completed,,,iOS
+I00259,C0070,2026-10-09 05:13:00,MOBILE_APP,Password reset,9,Abandoned,,,Unknown
+I00260,C0047,2026-10-03 21:17:00,WEB_BANKING,Loan enquiry,44,Completed,,,Unknown
+I00261,C0098,2026-11-13 21:22:00,MOBILE_APP,Change personal details,18,Completed,,,Android
+I00262,C0086,2026-10-18 09:56:00,MOBILE_APP,Balance enquiry,14,Abandoned,,,Unknown
+I00263,C0020,2026-10-14 22:15:00,WEB_BANKING,Loan enquiry,41,Completed,,,Android
+I00264,C0021,2026-10-24 06:06:00,ATM,Change personal details,40,Completed,,,Unknown
+I00265,C0055,2026-11-09 12:12:00,MOBILE_APP,Payment query,6,Abandoned,,,Unknown
+I00266,C0063,2026-10-07 05:34:00,CALL_CENTRE,Cash withdrawal,41,Abandoned,,AG003,Agent desktop
+I00267,C0071,2026-12-11 23:55:00,MOBILE_APP,Balance enquiry,18,Completed,,,Desktop
+I00268,C0015,2026-10-21 23:57:00,BRANCH,Account opening,31,Completed,BR001,AG021,ATM
+I00269,C0026,2026-10-14 13:54:00,ATM,Cash withdrawal,18,Escalated,,,iOS
+I00270,C0037,2026-10-31 07:32:00,MOBILE_APP,Card dispute,28,Completed,,,ATM
+I00271,C0046,2026-11-22 01:33:00,ATM,Card dispute,14,Completed,,,Desktop
+I00272,C0074,2026-11-14 02:11:00,MOBILE_APP,Cash withdrawal,18,Failed,,,ATM
+I00273,C0051,2026-10-13 20:14:00,MOBILE_APP,Loan enquiry,39,Completed,,,ATM
+I00274,C0003,2026-12-06 11:32:00,MOBILE_APP,Payment query,2,Completed,,,Teller terminal
+I00275,C0009,2026-10-01 08:13:00,MOBILE_APP,Account opening,42,Completed,,,Unknown
+I00276,C0080,2026-11-06 19:28:00,ATM,Balance enquiry,22,Escalated,,,Teller terminal
+I00277,C0009,2026-10-15 12:30:00,CALL_CENTRE,Change personal details,19,Completed,,AG019,Agent desktop
+I00278,C0068,2026-12-13 09:01:00,BRANCH,Loan enquiry,21,Completed,BR011,AG006,ATM
+I00279,C0087,2026-12-01 03:02:00,ATM,Account opening,12,Completed,,,Android
+I00280,C0076,2026-11-08 12:47:00,BRANCH,Card dispute,3,Completed,BR002,AG023,iOS
+I00281,C0033,2026-10-15 02:27:00,WEB_BANKING,Loan enquiry,23,Escalated,,,iOS
+I00282,C0020,2026-10-07 23:23:00,MOBILE_APP,Loan enquiry,37,Completed,,,Android
+I00283,C0090,2026-10-29 06:42:00,MOBILE_APP,Loan enquiry,11,Completed,,,Desktop
+I00284,C0087,2026-10-06 05:21:00,CALL_CENTRE,Account opening,36,Completed,,AG001,Agent desktop
+I00285,C0062,2026-11-15 04:27:00,MOBILE_APP,Password reset,43,Completed,,,Desktop
+I00286,C0082,2026-11-02 17:09:00,CALL_CENTRE,Change personal details,23,Completed,,AG027,Agent desktop
+I00287,C0002,2026-11-06 17:04:00,BRANCH,Payment query,30,Failed,BR001,AG029,Unknown
+I00288,C0015,2026-12-03 19:27:00,MOBILE_APP,Change personal details,9,Abandoned,,,Android
+I00289,C0036,2026-12-09 10:29:00,ATM,Cash withdrawal,36,Completed,,,iOS
+I00290,C0038,2026-10-25 07:43:00,MOBILE_APP,Balance enquiry,7,Abandoned,,,ATM
+I00291,C0049,2026-10-20 09:01:00,CALL_CENTRE,Balance enquiry,4,Completed,,AG028,Agent desktop
+I00292,C0053,2026-11-29 05:34:00,MOBILE_APP,Balance enquiry,34,Escalated,,,Desktop
+I00293,C0032,2026-11-27 23:06:00,MOBILE_APP,Cash withdrawal,4,Completed,,,ATM
+I00294,C0029,2026-10-09 13:30:00,WEB_BANKING,Card dispute,32,Completed,,,Android
+I00295,C0063,2026-10-08 15:59:00,ATM,Cash withdrawal,37,Completed,,,iOS
+I00296,C0005,2026-11-02 20:28:00,WEB_BANKING,Change personal details,31,Escalated,,,Android
+I00297,C0075,2026-10-13 08:25:00,MOBILE_APP,Cash withdrawal,24,Completed,,,Unknown
+I00298,C0067,2026-12-02 00:58:00,ATM,Loan enquiry,33,Completed,,,Teller terminal
+I00299,C0080,2026-10-09 06:21:00,MOBILE_APP,Loan enquiry,40,Completed,,,Unknown
+I00300,C0030,2026-12-09 10:06:00,CALL_CENTRE,Password reset,1,Completed,,AG008,Agent desktop
+I00301,C0059,2026-11-22 00:03:00,MOBILE_APP,Password reset,35,Completed,,,iOS
+I00302,C0063,2026-10-29 18:39:00,WEB_BANKING,Payment query,25,Completed,,,Android
+I00303,C0038,2026-10-17 21:25:00,MOBILE_APP,Cash withdrawal,36,Failed,,,iOS
+I00304,C0088,2026-11-23 16:32:00,CALL_CENTRE,Cash withdrawal,10,Completed,,AG015,Agent desktop
+I00305,C0036,2026-12-08 09:00:00,WEB_BANKING,Payment query,13,Completed,,,iOS
+I00306,C0014,2026-10-22 09:52:00,WEB_BANKING,Account opening,42,Completed,,,Desktop
+I00307,C0038,2026-11-27 07:32:00,CALL_CENTRE,Cash withdrawal,29,Failed,,AG018,Agent desktop
+I00308,C0079,2026-12-04 17:10:00,CALL_CENTRE,Loan enquiry,8,Completed,,AG019,Agent desktop
+I00309,C0010,2026-10-23 09:37:00,WEB_BANKING,Cash withdrawal,16,Completed,,,Teller terminal
+I00310,C0087,2026-10-29 08:17:00,WEB_BANKING,Cash withdrawal,39,Failed,,,Unknown
+I00311,C0040,2026-12-09 12:02:00,MOBILE_APP,Account opening,25,Abandoned,,,Android
+I00312,C0084,2026-11-18 05:50:00,WEB_BANKING,Cash withdrawal,36,Completed,,,iOS
+I00313,C0040,2026-11-27 14:56:00,MOBILE_APP,Balance enquiry,16,Abandoned,,,iOS
+I00314,C0067,2026-10-01 19:26:00,BRANCH,Balance enquiry,10,Completed,BR004,AG014,Desktop
+I00315,C0072,2026-11-15 19:58:00,ATM,Change personal details,28,Completed,,,Unknown
+I00316,C0025,2026-10-08 20:50:00,MOBILE_APP,Balance enquiry,9,Completed,,,Android
+I00317,C0027,2026-11-28 11:11:00,MOBILE_APP,Change personal details,19,Completed,,,Teller terminal
+I00318,C0036,2026-11-08 07:39:00,BRANCH,Change personal details,9,Completed,BR007,AG017,Teller terminal
+I00319,C0050,2026-12-13 05:02:00,CALL_CENTRE,Password reset,35,Abandoned,,AG023,Agent desktop
+I00320,C0072,2026-10-12 08:22:00,WEB_BANKING,Change personal details,32,Abandoned,,,Android
+I00321,C0016,2026-11-10 01:30:00,CALL_CENTRE,Account opening,10,Completed,,AG008,Agent desktop
+I00322,C0055,2026-12-14 20:16:00,CALL_CENTRE,Card dispute,24,Completed,,AG020,Agent desktop
+I00323,C0097,2026-12-02 07:05:00,ATM,Account opening,13,Completed,,,Desktop
+I00324,C0058,2026-11-07 15:31:00,ATM,Card dispute,14,Completed,,,iOS
+I00325,C0056,2026-11-27 08:37:00,MOBILE_APP,Account opening,17,Abandoned,,,Teller terminal
+I00326,C0051,2026-10-28 17:05:00,MOBILE_APP,Loan enquiry,20,Escalated,,,iOS
+I00327,C0026,2026-12-13 04:57:00,MOBILE_APP,Payment query,26,Completed,,,Desktop
+I00328,C0091,2026-10-02 22:05:00,WEB_BANKING,Loan enquiry,27,Completed,,,Unknown
+I00329,C0049,2026-10-15 07:59:00,MOBILE_APP,Cash withdrawal,36,Completed,,,Teller terminal
+I00330,C0028,2026-11-11 08:51:00,MOBILE_APP,Change personal details,16,Completed,,,ATM
+I00331,C0049,2026-10-25 12:48:00,BRANCH,Balance enquiry,22,Completed,BR010,AG017,Android
+I00332,C0042,2026-11-08 03:59:00,ATM,Change personal details,27,Failed,,,iOS
+I00333,C0096,2026-11-25 07:52:00,BRANCH,Balance enquiry,26,Completed,BR010,AG001,Unknown
+I00334,C0014,2026-11-16 07:34:00,ATM,Cash withdrawal,16,Escalated,,,Unknown
+I00335,C0093,2026-12-08 21:58:00,BRANCH,Payment query,11,Completed,BR002,AG013,Unknown
+I00336,C0076,2026-11-19 18:46:00,ATM,Payment query,23,Completed,,,Teller terminal
+I00337,C0063,2026-11-05 13:54:00,WEB_BANKING,Password reset,24,Completed,,,Teller terminal
+I00338,C0031,2026-12-08 11:01:00,CALL_CENTRE,Cash withdrawal,5,Abandoned,,AG004,Agent desktop
+I00339,C0038,2026-10-21 04:34:00,WEB_BANKING,Change personal details,30,Completed,,,iOS
+I00340,C0018,2026-12-06 05:08:00,BRANCH,Account opening,29,Completed,BR010,AG027,iOS
+I00341,C0004,2026-10-08 16:53:00,CALL_CENTRE,Balance enquiry,44,Escalated,,AG026,Agent desktop
+I00342,C0034,2026-10-13 15:13:00,BRANCH,Change personal details,5,Abandoned,BR003,AG029,Unknown
+I00343,C0024,2026-10-29 01:00:00,ATM,Balance enquiry,43,Completed,,,iOS
+I00344,C0031,2026-12-08 17:53:00,ATM,Payment query,3,Completed,,,Desktop
+I00345,C0013,2026-12-03 08:33:00,WEB_BANKING,Payment query,23,Abandoned,,,Desktop
+I00346,C0029,2026-10-01 00:17:00,BRANCH,Change personal details,17,Completed,BR011,AG023,iOS
+I00347,C0073,2026-12-08 17:17:00,MOBILE_APP,Cash withdrawal,31,Completed,,,Unknown
+I00348,C0086,2026-11-09 01:13:00,WEB_BANKING,Card dispute,28,Completed,,,iOS
+I00349,C0012,2026-10-13 05:24:00,MOBILE_APP,Loan enquiry,33,Completed,,,Teller terminal
+I00350,C0054,2026-12-01 11:39:00,MOBILE_APP,Payment query,4,Completed,,,Unknown
+I00351,C0012,2026-12-10 14:54:00,WEB_BANKING,Balance enquiry,5,Completed,,,Teller terminal
+I00352,C0055,2026-11-29 02:19:00,ATM,Loan enquiry,39,Failed,,,iOS
+I00353,C0033,2026-11-07 17:35:00,CALL_CENTRE,Cash withdrawal,4,Abandoned,,AG003,Agent desktop
+I00354,C0022,2026-11-12 08:32:00,WEB_BANKING,Change personal details,16,Completed,,,Desktop
+I00355,C0064,2026-10-23 08:03:00,WEB_BANKING,Change personal details,22,Completed,,,iOS
+I00356,C0095,2026-12-04 02:20:00,BRANCH,Balance enquiry,2,Completed,BR011,AG026,Teller terminal
+I00357,C0080,2026-10-13 15:02:00,WEB_BANKING,Cash withdrawal,27,Completed,,,Desktop
+I00358,C0087,2026-10-05 21:22:00,MOBILE_APP,Account opening,18,Completed,,,Desktop
+I00359,C0086,2026-10-12 14:59:00,WEB_BANKING,Loan enquiry,10,Failed,,,Unknown
+I00360,C0086,2026-10-15 00:22:00,WEB_BANKING,Payment query,10,Completed,,,Teller terminal
+I00361,C0063,2026-11-11 17:54:00,CALL_CENTRE,Account opening,26,Completed,,AG015,Agent desktop
+I00362,C0005,2026-10-22 17:33:00,BRANCH,Balance enquiry,25,Abandoned,BR004,AG005,ATM
+I00363,C0088,2026-10-08 23:36:00,ATM,Payment query,34,Failed,,,Android
+I00364,C0050,2026-12-03 22:40:00,MOBILE_APP,Card dispute,28,Completed,,,iOS
+I00365,C0087,2026-11-12 20:55:00,MOBILE_APP,Account opening,24,Abandoned,,,Desktop
+I00366,C0008,2026-11-28 21:54:00,MOBILE_APP,Payment query,19,Abandoned,,,ATM
+I00367,C0065,2026-12-09 06:05:00,ATM,Account opening,38,Completed,,,Unknown
+I00368,C0085,2026-10-18 11:21:00,MOBILE_APP,Change personal details,42,Escalated,,,Unknown
+I00369,C0100,2026-10-30 17:45:00,MOBILE_APP,Change personal details,2,Completed,,,Unknown
+I00370,C0056,2026-11-20 07:37:00,MOBILE_APP,Password reset,32,Completed,,,Desktop
+I00371,C0032,2026-10-03 06:03:00,CALL_CENTRE,Change personal details,42,Completed,,AG017,Agent desktop
+I00372,C0080,2026-10-20 07:33:00,WEB_BANKING,Change personal details,13,Abandoned,,,Desktop
+I00373,C0065,2026-10-29 22:08:00,BRANCH,Account opening,31,Escalated,BR003,AG008,ATM
+I00374,C0017,2026-11-14 04:53:00,CALL_CENTRE,Payment query,31,Completed,,AG013,Agent desktop
+I00375,C0094,2026-11-14 01:38:00,CALL_CENTRE,Password reset,44,Completed,,AG007,Agent desktop
+I00376,C0067,2026-12-09 05:01:00,CALL_CENTRE,Change personal details,10,Abandoned,,AG029,Agent desktop
+I00377,C0012,2026-10-13 10:36:00,MOBILE_APP,Change personal details,2,Completed,,,Android
+I00378,C0070,2026-10-16 12:33:00,CALL_CENTRE,Password reset,37,Escalated,,AG019,Agent desktop
+I00379,C0043,2026-10-06 05:54:00,BRANCH,Password reset,33,Completed,BR004,AG013,iOS
+I00380,C0065,2026-11-04 22:20:00,BRANCH,Cash withdrawal,22,Completed,BR003,AG003,Android
+I00381,C0051,2026-10-24 23:25:00,ATM,Cash withdrawal,4,Completed,,,ATM
+I00382,C0093,2026-11-29 00:30:00,CALL_CENTRE,Loan enquiry,39,Completed,,AG022,Agent desktop
+I00383,C0070,2026-11-23 13:05:00,BRANCH,Balance enquiry,28,Completed,BR009,AG016,Teller terminal
+I00384,C0087,2026-11-06 06:14:00,BRANCH,Cash withdrawal,24,Failed,BR006,AG007,Teller terminal
+I00385,C0098,2026-10-29 09:30:00,WEB_BANKING,Change personal details,38,Completed,,,Android
+I00386,C0010,2026-10-05 01:17:00,MOBILE_APP,Balance enquiry,44,Completed,,,Android
+I00387,C0001,2026-12-10 22:33:00,ATM,Card dispute,6,Completed,,,Android
+I00388,C0018,2026-10-14 16:29:00,CALL_CENTRE,Account opening,15,Completed,,AG014,Agent desktop
+I00389,C0066,2026-11-03 08:15:00,MOBILE_APP,Cash withdrawal,14,Completed,,,iOS
+I00390,C0041,2026-11-11 04:17:00,BRANCH,Balance enquiry,20,Escalated,BR011,AG010,Unknown
+I00391,C0070,2026-11-21 18:01:00,MOBILE_APP,Card dispute,10,Failed,,,Desktop
+I00392,C0008,2026-10-27 09:34:00,MOBILE_APP,Payment query,26,Completed,,,Android
+I00393,C0002,2026-12-01 20:51:00,WEB_BANKING,Loan enquiry,8,Completed,,,Unknown
+I00394,C0061,2026-10-13 14:34:00,CALL_CENTRE,Account opening,44,Completed,,AG011,Agent desktop
+I00395,C0038,2026-11-25 13:07:00,WEB_BANKING,Password reset,5,Completed,,,Android
+I00396,C0059,2026-12-12 01:53:00,WEB_BANKING,Loan enquiry,22,Completed,,,Desktop
+I00397,C0065,2026-10-21 13:10:00,MOBILE_APP,Balance enquiry,11,Completed,,,iOS
+I00398,C0039,2026-10-10 09:57:00,MOBILE_APP,Cash withdrawal,37,Completed,,,Unknown
+I00399,C0047,2026-10-12 10:38:00,MOBILE_APP,Password reset,10,Escalated,,,ATM
+I00400,C0008,2026-11-29 06:51:00,BRANCH,Password reset,43,Completed,BR008,AG028,Desktop
+I00401,C0092,2026-10-23 20:57:00,ATM,Cash withdrawal,2,Abandoned,,,Teller terminal
+I00402,C0073,2026-10-15 02:14:00,ATM,Card dispute,31,Completed,,,Unknown
+I00403,C0032,2026-12-02 02:09:00,CALL_CENTRE,Balance enquiry,42,Completed,,AG017,Agent desktop
+I00404,C0031,2026-11-05 02:16:00,MOBILE_APP,Account opening,24,Completed,,,Teller terminal
+I00405,C0015,2026-10-14 01:01:00,MOBILE_APP,Change personal details,34,Completed,,,Teller terminal
+I00406,C0078,2026-10-20 07:47:00,MOBILE_APP,Cash withdrawal,4,Escalated,,,Desktop
+I00407,C0023,2026-11-15 06:44:00,WEB_BANKING,Loan enquiry,17,Completed,,,iOS
+I00408,C0030,2026-11-11 01:20:00,MOBILE_APP,Payment query,13,Completed,,,ATM
+I00409,C0007,2026-11-23 09:37:00,WEB_BANKING,Change personal details,19,Abandoned,,,Android
+I00410,C0057,2026-10-27 10:58:00,CALL_CENTRE,Cash withdrawal,19,Completed,,AG026,Agent desktop
+I00411,C0092,2026-11-17 18:48:00,ATM,Loan enquiry,20,Completed,,,Desktop
+I00412,C0045,2026-10-18 16:51:00,WEB_BANKING,Change personal details,39,Completed,,,Teller terminal
+I00413,C0049,2026-10-30 05:13:00,MOBILE_APP,Card dispute,22,Escalated,,,Teller terminal
+I00414,C0084,2026-12-02 06:00:00,WEB_BANKING,Loan enquiry,1,Completed,,,Teller terminal
+I00415,C0027,2026-10-25 12:58:00,WEB_BANKING,Card dispute,13,Completed,,,ATM
+I00416,C0065,2026-10-08 06:49:00,WEB_BANKING,Balance enquiry,12,Failed,,,Android
+I00417,C0082,2026-10-20 12:47:00,ATM,Account opening,24,Abandoned,,,Teller terminal
+I00418,C0029,2026-11-30 03:25:00,BRANCH,Payment query,31,Completed,BR011,AG012,Desktop
+I00419,C0054,2026-11-21 12:48:00,MOBILE_APP,Change personal details,23,Completed,,,Teller terminal
+I00420,C0006,2026-12-04 04:08:00,ATM,Card dispute,7,Completed,,,ATM
+I00421,C0026,2026-12-08 02:20:00,MOBILE_APP,Cash withdrawal,37,Completed,,,ATM
+I00422,C0016,2026-12-01 11:21:00,WEB_BANKING,Account opening,26,Abandoned,,,Unknown
+I00423,C0099,2026-10-22 01:35:00,WEB_BANKING,Change personal details,41,Completed,,,Android
+I00424,C0026,2026-11-27 07:59:00,BRANCH,Payment query,40,Completed,BR003,AG004,Android
+I00425,C0075,2026-11-19 07:35:00,CALL_CENTRE,Loan enquiry,40,Completed,,AG010,Agent desktop
+I00426,C0020,2026-12-09 07:36:00,ATM,Payment query,19,Completed,,,ATM
+I00427,C0014,2026-10-31 10:37:00,MOBILE_APP,Balance enquiry,23,Completed,,,Teller terminal
+I00428,C0093,2026-12-11 14:16:00,MOBILE_APP,Change personal details,21,Escalated,,,Android
+I00429,C0087,2026-11-16 12:07:00,ATM,Account opening,33,Completed,,,Desktop
+I00430,C0073,2026-10-26 06:07:00,ATM,Payment query,39,Completed,,,Teller terminal
+I00431,C0015,2026-12-03 19:52:00,BRANCH,Payment query,3,Completed,BR001,AG008,Android
+I00432,C0027,2026-12-09 23:48:00,MOBILE_APP,Card dispute,25,Completed,,,Teller terminal
+I00433,C0078,2026-10-03 20:46:00,MOBILE_APP,Balance enquiry,33,Escalated,,,Android
+I00434,C0075,2026-12-10 05:49:00,ATM,Password reset,26,Completed,,,Teller terminal
+I00435,C0032,2026-11-18 15:07:00,ATM,Balance enquiry,16,Completed,,,ATM
+I00436,C0005,2026-11-09 17:37:00,ATM,Card dispute,17,Completed,,,Android
+I00437,C0063,2026-10-27 10:05:00,WEB_BANKING,Cash withdrawal,37,Completed,,,ATM
+I00438,C0100,2026-10-31 23:59:00,MOBILE_APP,Balance enquiry,35,Completed,,,Unknown
+I00439,C0096,2026-11-28 02:15:00,MOBILE_APP,Password reset,38,Completed,,,ATM
+I00440,C0060,2026-11-18 21:46:00,MOBILE_APP,Password reset,34,Completed,,,Desktop
+I00441,C0005,2026-12-14 15:23:00,ATM,Account opening,27,Completed,,,Desktop
+I00442,C0058,2026-11-26 21:55:00,MOBILE_APP,Balance enquiry,19,Escalated,,,ATM
+I00443,C0027,2026-10-30 04:30:00,MOBILE_APP,Balance enquiry,18,Completed,,,Android
+I00444,C0012,2026-12-13 18:30:00,WEB_BANKING,Card dispute,16,Completed,,,Unknown
+I00445,C0034,2026-12-03 15:44:00,MOBILE_APP,Password reset,4,Completed,,,Desktop
+I00446,C0074,2026-11-04 08:01:00,BRANCH,Account opening,20,Completed,BR004,AG025,Desktop
+I00447,C0077,2026-11-02 14:21:00,WEB_BANKING,Change personal details,25,Completed,,,Teller terminal
+I00448,C0091,2026-12-04 15:25:00,MOBILE_APP,Balance enquiry,36,Completed,,,ATM
+I00449,C0085,2026-10-19 02:39:00,WEB_BANKING,Password reset,25,Completed,,,Android
+I00450,C0020,2026-11-29 01:15:00,CALL_CENTRE,Payment query,43,Completed,,AG016,Agent desktop
+I00451,C0085,2026-11-14 01:22:00,MOBILE_APP,Loan enquiry,5,Completed,,,iOS
+I00452,C0041,2026-11-15 18:34:00,CALL_CENTRE,Card dispute,36,Completed,,AG021,Agent desktop
+I00453,C0053,2026-11-10 19:26:00,ATM,Change personal details,28,Completed,,,Unknown
+I00454,C0055,2026-10-28 05:12:00,WEB_BANKING,Card dispute,19,Completed,,,Android
+I00455,C0054,2026-12-05 01:50:00,MOBILE_APP,Change personal details,34,Completed,,,ATM
+I00456,C0005,2026-10-19 06:35:00,MOBILE_APP,Payment query,31,Completed,,,Desktop
+I00457,C0030,2026-10-06 06:12:00,ATM,Loan enquiry,30,Completed,,,iOS
+I00458,C0098,2026-11-12 05:33:00,ATM,Cash withdrawal,10,Completed,,,Desktop
+I00459,C0008,2026-10-14 20:01:00,WEB_BANKING,Account opening,12,Completed,,,Unknown
+I00460,C0043,2026-11-14 23:48:00,CALL_CENTRE,Payment query,27,Abandoned,,AG026,Agent desktop
+I00461,C0020,2026-10-18 05:58:00,MOBILE_APP,Card dispute,38,Completed,,,ATM
+I00462,C0002,2026-10-31 10:14:00,WEB_BANKING,Loan enquiry,24,Completed,,,Teller terminal
+I00463,C0010,2026-11-23 02:23:00,BRANCH,Change personal details,32,Completed,BR010,AG002,Desktop
+I00464,C0058,2026-11-13 06:58:00,MOBILE_APP,Cash withdrawal,44,Completed,,,Desktop
+I00465,C0041,2026-12-09 10:44:00,MOBILE_APP,Card dispute,18,Escalated,,,Unknown
+I00466,C0052,2026-11-30 18:46:00,WEB_BANKING,Balance enquiry,23,Completed,,,Desktop
+I00467,C0014,2026-11-11 04:12:00,ATM,Password reset,34,Completed,,,ATM
+I00468,C0025,2026-11-10 16:33:00,ATM,Cash withdrawal,31,Completed,,,Desktop
+I00469,C0056,2026-10-17 09:13:00,WEB_BANKING,Card dispute,36,Completed,,,Android
+I00470,C0081,2026-11-29 20:31:00,CALL_CENTRE,Loan enquiry,42,Completed,,AG003,Agent desktop
+I00471,C0037,2026-10-24 02:33:00,MOBILE_APP,Loan enquiry,6,Completed,,,Android
+I00472,C0052,2026-11-05 20:04:00,ATM,Password reset,33,Completed,,,Desktop
+I00473,C0057,2026-12-14 08:32:00,WEB_BANKING,Payment query,5,Failed,,,Android
+I00474,C0006,2026-11-13 05:29:00,BRANCH,Password reset,12,Completed,BR011,AG018,Unknown
+I00475,C0050,2026-10-03 19:01:00,MOBILE_APP,Cash withdrawal,22,Completed,,,Android
+I00476,C0079,2026-12-04 06:12:00,CALL_CENTRE,Account opening,13,Abandoned,,AG022,Agent desktop
+I00477,C0085,2026-10-16 21:34:00,ATM,Loan enquiry,16,Abandoned,,,Desktop
+I00478,C0066,2026-11-14 16:05:00,MOBILE_APP,Account opening,44,Completed,,,iOS
+I00479,C0079,2026-12-02 10:21:00,ATM,Account opening,4,Escalated,,,Desktop
+I00480,C0064,2026-11-11 21:09:00,MOBILE_APP,Loan enquiry,39,Completed,,,Unknown
+I00481,C0057,2026-11-09 18:14:00,CALL_CENTRE,Payment query,28,Completed,,AG005,Agent desktop
+I00482,C0070,2026-10-10 13:23:00,BRANCH,Payment query,11,Completed,BR009,AG020,iOS
+I00483,C0016,2026-11-05 00:04:00,CALL_CENTRE,Balance enquiry,32,Completed,,AG016,Agent desktop
+I00484,C0085,2026-10-21 08:47:00,WEB_BANKING,Change personal details,13,Completed,,,ATM
+I00485,C0014,2026-10-25 03:45:00,MOBILE_APP,Cash withdrawal,24,Completed,,,ATM
+I00486,C0066,2026-10-26 13:23:00,CALL_CENTRE,Cash withdrawal,33,Completed,,AG008,Agent desktop
+I00487,C0020,2026-12-12 05:49:00,ATM,Change personal details,22,Escalated,,,Desktop
+I00488,C0066,2026-10-02 09:13:00,ATM,Balance enquiry,15,Completed,,,Teller terminal
+I00489,C0030,2026-11-02 14:25:00,MOBILE_APP,Card dispute,28,Completed,,,Unknown
+I00490,C0098,2026-11-04 00:27:00,MOBILE_APP,Loan enquiry,42,Completed,,,Android
+I00491,C0039,2026-10-22 01:40:00,WEB_BANKING,Password reset,1,Completed,,,Teller terminal
+I00492,C0074,2026-10-11 15:43:00,WEB_BANKING,Password reset,14,Completed,,,Desktop
+I00493,C0052,2026-11-19 08:05:00,MOBILE_APP,Card dispute,31,Completed,,,Android
+I00494,C0038,2026-10-29 15:59:00,BRANCH,Loan enquiry,14,Completed,BR010,AG010,Android
+I00495,C0088,2026-11-27 12:26:00,ATM,Change personal details,17,Completed,,,Unknown
+I00496,C0008,2026-11-14 00:58:00,MOBILE_APP,Loan enquiry,22,Completed,,,iOS
+I00497,C0037,2026-10-24 23:49:00,ATM,Card dispute,19,Completed,,,Teller terminal
+I00498,C0094,2026-10-28 20:50:00,MOBILE_APP,Balance enquiry,10,Abandoned,,,iOS
+I00499,C0019,2026-10-26 10:52:00,BRANCH,Account opening,11,Completed,BR005,AG028,Android
+I00500,C0093,2026-10-20 03:23:00,WEB_BANKING,Change personal details,26,Completed,,,Unknown
+I00002,C0097,2026-10-02 16:12:00,MOBILE_APP,Card dispute,18,Completed,,,Teller terminal

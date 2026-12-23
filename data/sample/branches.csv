@@ -1,0 +1,13 @@
+branch_id,branch_name,city,province,region,is_active
+BR001,Johannesburg CBD,Johannesburg,Gauteng,Gauteng,True
+BR002,Sandton City,Sandton,Gauteng,Gauteng,True
+BR003,Soweto Central,Soweto,Gauteng,Gauteng,True
+BR004,Pretoria Central,Pretoria,Gauteng,Gauteng,True
+BR005,Midrand,Midrand,Gauteng,Gauteng,True
+BR006,Tembisa,Tembisa,Gauteng,Gauteng,True
+BR007,Durban Central,Durban,KwaZulu-Natal,KwaZulu-Natal,True
+BR008,Cape Town CBD,Cape Town,Western Cape,Western Cape,True
+BR009,Polokwane,Polokwane,Limpopo,Limpopo,True
+BR010,Mbombela,Mbombela,Mpumalanga,Mpumalanga,True
+BR011,Rosebank,Johannesburg,Gauteng,Gauteng,False
+BR012,Fourways,Johannesburg,Gauteng,Gauteng,True
