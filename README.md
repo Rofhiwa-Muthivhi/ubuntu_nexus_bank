@@ -48,3 +48,64 @@ The platform will focus on:
 - **Analytical Readiness:** Preparing trusted, business-ready datasets for reporting and analytical consumption.
 
 The resulting platform will support analytical use cases such as customer activity analysis, transaction trends, digital channel utilisation, payment behaviour, service performance and the identification of potential fraud indicators.
+
+---
+
+## 🔍 Data Understanding and Profiling
+
+This stage focuses on examining the structure, characteristics, relationships and quality of the synthetic banking datasets. The objective is to understand the information contained in each dataset, identify potential data quality issues, and establish a clear understanding of the source data before proceeding with data engineering activities.
+
+### 🛠️ Profiling Environment
+
+I selected **Databricks Free Edition** as the primary environment for the initial data exploration and profiling activities.
+
+Using Unity Catalog, I established a dedicated catalog and profiling schema, together with a managed volume for storing the source CSV files. Spark SQL will be used to investigate and profile the datasets.
+
+The initial environment setup included:
+
+- Creating the ubuntu_nexus_bank catalog.
+- Establishing the profiling schema.
+- Creating the source_data managed volume.
+- Uploading the source datasets.
+- Creating SQL notebooks for data exploration and profiling.
+
+**📸 Environment Setup Evidence**
+
+**Unity Catalog**
+
+[View Unity Catalog Setup](./assets/screenshots/databricks/01_unity_catalog.png)
+
+**Profiling Schema**
+
+[View Profiling Schema](./assets/screenshots/databricks/02_profiling_schema.png)
+
+**Source Data Volume**
+
+[View Source Data Volume](./assets/screenshots/databricks/03_source_data_volume.png)
+
+**Customer Dataset Upload**
+
+[View Customer Dataset Upload](./assets/screenshots/databricks/04_customers_upload.png)
+
+### 🎯 What This Stage Aims to Achieve
+
+The profiling exercise will establish a better understanding of each source dataset through:
+
+- Dataset structure, column definitions and data types.
+- Record counts and dataset grain.
+- Business keys and potential relationships.
+- Missing values, duplicate records and invalid data.
+- Categorical distributions and value patterns.
+- Potential data quality issues requiring further investigation.
+
+The findings will provide the foundation for developing the Bronze, Silver and Gold layers of the banking data platform.
+
+### 📚 Detailed Documentation
+
+Each source dataset will have its own profiling report documenting the investigation, findings, data quality observations and relevant SQL queries.
+
+The detailed reports and supporting technical documentation are maintained separately from this README.
+
+**[Explore Data Profiling Documentation →](Documentation/Data%20Profiling/)**
+
+---
